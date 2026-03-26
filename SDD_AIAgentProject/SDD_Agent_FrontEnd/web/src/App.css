@@ -1,0 +1,392 @@
+@import './styles/variables.css';
+
+/* ========================================
+   全局样式
+   ======================================== */
+
+/* 全局容器 */
+.app-container {
+  height: 100vh;
+  overflow: hidden;
+  background: var(--bg-base);
+  padding: var(--space-md);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-md);
+}
+
+/* 主布局容器 - 圆角矩形 */
+.app-container > .ant-layout {
+  flex: 1;
+  min-height: 0;
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  background: var(--bg-elevated);
+  box-shadow: var(--shadow-card);
+  border: 1px solid var(--border-subtle);
+}
+
+/* ========================================
+   统一顶部菜单栏 - 独立圆角矩形
+   ======================================== */
+.app-header {
+  height: 56px;
+  line-height: 56px;
+  background: var(--bg-card) !important;
+  border: 1px solid var(--border-subtle);
+  display: flex;
+  align-items: center;
+  padding: 0 var(--space-xl) !important;
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-card);
+  flex-shrink: 0;
+}
+
+.header-brand {
+  font-size: 20px;
+  font-weight: 700;
+  color: #4a9eff;
+  margin-right: 40px;
+  cursor: pointer;
+  transition: all var(--transition-fast);
+  text-shadow: 0 2px 8px rgba(74, 158, 255, 0.3);
+}
+
+.header-brand:hover {
+  color: #6bb3ff;
+  text-shadow: 0 2px 12px rgba(74, 158, 255, 0.5);
+}
+
+.header-menu {
+  flex: 1;
+  background: transparent !important;
+  border-bottom: none !important;
+  line-height: 54px;
+}
+
+.header-menu .ant-menu-item {
+  color: var(--text-secondary) !important;
+  border-radius: var(--radius-md);
+  margin: 0 var(--space-xs);
+  transition: all var(--transition-fast);
+}
+
+.header-menu .ant-menu-item:hover {
+  color: var(--text-primary) !important;
+  background: var(--bg-hover) !important;
+}
+
+.header-menu .ant-menu-item-selected {
+  color: var(--accent-blue) !important;
+  background: var(--accent-blue-light) !important;
+}
+
+.header-menu .ant-menu-item-selected::after {
+  border-bottom-color: var(--accent-blue) !important;
+}
+
+.header-menu .ant-menu-item:focus-visible {
+  box-shadow: var(--focus-ring);
+  outline: none;
+}
+
+/* ========================================
+   彩色立体图标
+   ======================================== */
+.menu-icon {
+  font-size: 18px !important;
+  filter: drop-shadow(0 2px 3px rgba(0, 0, 0, 0.3));
+  transition: all var(--transition-fast);
+}
+
+.header-menu .ant-menu-item:hover .menu-icon {
+  transform: scale(1.1);
+  filter: drop-shadow(0 3px 6px rgba(0, 0, 0, 0.4));
+}
+
+/* 首页 - 橙色 */
+.menu-icon-home {
+  color: #fa8c16 !important;
+}
+
+.header-menu .ant-menu-item:hover .menu-icon-home {
+  color: #ffa940 !important;
+  filter: drop-shadow(0 3px 8px rgba(250, 140, 22, 0.5));
+}
+
+/* AI 图片生成 - 粉紫色 */
+.menu-icon-img {
+  color: #eb2f96 !important;
+}
+
+.header-menu .ant-menu-item:hover .menu-icon-img {
+  color: #f759ab !important;
+  filter: drop-shadow(0 3px 8px rgba(235, 47, 150, 0.5));
+}
+
+/* AI 对话 - 青色 */
+.menu-icon-chat {
+  color: #13c2c2 !important;
+}
+
+.header-menu .ant-menu-item:hover .menu-icon-chat {
+  color: #36cfc9 !important;
+  filter: drop-shadow(0 3px 8px rgba(19, 194, 194, 0.5));
+}
+
+/* 小游戏 - 紫色 */
+.menu-icon-games {
+  color: #722ed1 !important;
+}
+
+.header-menu .ant-menu-item:hover .menu-icon-games {
+  color: #9254de !important;
+  filter: drop-shadow(0 3px 8px rgba(114, 46, 209, 0.5));
+}
+
+/* ========================================
+   主内容区
+   ======================================== */
+.app-main {
+  flex: 1;
+  min-height: 0;
+  overflow: hidden;
+  background: var(--bg-base);
+  border-radius: var(--radius-lg);
+}
+
+/* ========================================
+   首页内容
+   ======================================== */
+.home-content {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: var(--space-3xl);
+  background: var(--bg-base);
+}
+
+.home-title {
+  font-size: 72px;
+  font-weight: 700;
+  color: var(--text-primary);
+  margin-bottom: var(--space-lg);
+  letter-spacing: -1px;
+}
+
+.home-subtitle {
+  font-size: 24px;
+  color: var(--text-secondary);
+  margin-bottom: var(--space-3xl);
+}
+
+.home-powered {
+  font-size: 14px;
+  color: var(--text-tertiary);
+}
+
+/* ========================================
+   聊天页面布局
+   ======================================== */
+.app-sider {
+  background: var(--bg-elevated) !important;
+  box-shadow: var(--shadow-panel);
+}
+
+.left-sider {
+  border-right: 1px solid var(--border-subtle);
+}
+
+.right-sider {
+  border-left: 1px solid var(--border-subtle);
+}
+
+.app-content {
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  background: var(--bg-base);
+}
+
+.sider-header {
+  padding: var(--space-md) var(--space-lg);
+  border-bottom: 1px solid var(--border-subtle);
+}
+
+/* ========================================
+   通用按钮样式覆盖
+   ======================================== */
+.ant-btn {
+  border-radius: var(--radius-md) !important;
+  font-weight: 500;
+  transition: all var(--transition-fast);
+}
+
+.ant-btn:focus-visible {
+  box-shadow: var(--focus-ring) !important;
+  outline: none !important;
+}
+
+.ant-btn-primary {
+  background: var(--accent-blue) !important;
+  border-color: var(--accent-blue) !important;
+}
+
+.ant-btn-primary:hover {
+  background: var(--accent-blue-hover) !important;
+  border-color: var(--accent-blue-hover) !important;
+  transform: translateY(-1px);
+  box-shadow: var(--shadow-hover);
+}
+
+.ant-btn-primary:active {
+  transform: translateY(0);
+}
+
+/* ========================================
+   通用输入框样式覆盖
+   ======================================== */
+.ant-input,
+.ant-input-affix-wrapper {
+  border-radius: var(--radius-md) !important;
+  background: var(--bg-input) !important;
+  border-color: var(--border-default) !important;
+  color: var(--text-primary) !important;
+  transition: all var(--transition-fast);
+}
+
+.ant-input:hover,
+.ant-input-affix-wrapper:hover {
+  border-color: var(--border-strong) !important;
+}
+
+.ant-input:focus,
+.ant-input-affix-wrapper:focus,
+.ant-input-affix-wrapper-focused {
+  border-color: var(--accent-blue) !important;
+  box-shadow: 0 0 0 2px var(--accent-blue-light) !important;
+}
+
+.ant-input::placeholder {
+  color: var(--text-tertiary) !important;
+}
+
+/* ========================================
+   通用 Modal 样式覆盖
+   ======================================== */
+.ant-modal-content {
+  border-radius: var(--radius-lg) !important;
+  background: var(--bg-card) !important;
+  box-shadow: var(--shadow-modal) !important;
+  overflow: hidden;
+}
+
+.ant-modal-header {
+  background: transparent !important;
+  border-bottom: none !important;
+  padding: var(--space-xl) var(--space-xl) var(--space-md) !important;
+}
+
+.ant-modal-title {
+  font-size: 18px;
+  font-weight: 600;
+  color: var(--text-primary) !important;
+}
+
+.ant-modal-body {
+  background: transparent !important;
+  padding: var(--space-md) var(--space-xl) !important;
+}
+
+.ant-modal-footer {
+  background: transparent !important;
+  border-top: none !important;
+  padding: var(--space-md) var(--space-xl) var(--space-xl) !important;
+}
+
+.ant-modal-close {
+  color: var(--text-tertiary) !important;
+  transition: color var(--transition-fast);
+}
+
+.ant-modal-close:hover {
+  color: var(--text-primary) !important;
+}
+
+/* ========================================
+   滚动条样式
+   ======================================== */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--border-default);
+  border-radius: var(--radius-sm);
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--border-strong);
+}
+
+/* ========================================
+   系统提示词 Modal 深色主题
+   ======================================== */
+.system-prompt-modal .ant-modal-content {
+  background: #1e1e1e !important;
+  border: none !important;
+  padding: 0 !important;
+}
+
+.system-prompt-modal .ant-modal-content > .ant-modal-header,
+.system-prompt-modal .ant-modal-content > .ant-modal-body,
+.system-prompt-modal .ant-modal-content > .ant-modal-footer {
+  background: #1e1e1e !important;
+}
+
+/* Ant Design 5.x 新结构 */
+.system-prompt-modal .ant-modal-content .ant-modal-header {
+  background: #1e1e1e !important;
+  margin: 0 !important;
+  padding: 16px 24px !important;
+  border-bottom: 1px solid #333 !important;
+}
+
+.system-prompt-modal .ant-modal-content .ant-modal-body {
+  background: #1e1e1e !important;
+  padding: 24px !important;
+}
+
+.system-prompt-modal .ant-modal-content .ant-modal-footer {
+  background: #1e1e1e !important;
+  margin: 0 !important;
+  padding: 16px 24px !important;
+  border-top: 1px solid #333 !important;
+}
+
+/* 深色 Modal 内容 - 通过 classNames 设置 */
+.dark-modal-content {
+  background: #1e1e1e !important;
+  border: none !important;
+  padding: 0 !important;
+}
+
+.dark-modal-content::before,
+.dark-modal-content::after {
+  display: none !important;
+}
+
+/* ant-modal-container 是 Ant Design 5.x 的新结构 */
+.system-prompt-modal .ant-modal-container {
+  background: #1e1e1e !important;
+  border: none !important;
+  border-radius: 8px !important;
+  overflow: hidden !important;
+}

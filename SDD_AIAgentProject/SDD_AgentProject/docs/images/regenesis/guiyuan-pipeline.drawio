@@ -1,0 +1,67 @@
+<mxfile host="Electron" agent="Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) draw.io/29.3.0 Chrome/140.0.7339.249 Electron/38.7.2 Safari/537.36" version="29.3.0">
+  <diagram id="guiyuan-pipeline" name="归元处理全流程">
+    <mxGraphModel dx="1234" dy="883" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1000" pageHeight="1500" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title" parent="1" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fillColor=none;strokeColor=none;" value="&lt;font style=&quot;font-size: 20px;&quot;&gt;&lt;b&gt;🔄 归元处理全流程&lt;/b&gt;&lt;/font&gt;" vertex="1">
+          <mxGeometry height="40" width="500" x="250" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="input" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#666666;shadow=1;arcSize=12;strokeWidth=2;" value="&lt;font style=&quot;font-size: 15px;&quot;&gt;&lt;b&gt;📦 任意游戏源码&lt;/b&gt;&lt;/font&gt;&lt;br&gt;&lt;font style=&quot;font-size: 11px;&quot; color=&quot;#666666&quot;&gt;Phaser / React / 原生 JS / Three.js / ...&lt;/font&gt;" vertex="1">
+          <mxGeometry height="70" width="500" x="250" y="80" as="geometry" />
+        </mxCell>
+        <mxCell id="a1" edge="1" parent="1" source="input" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#6c8ebf;strokeWidth=3;endArrow=blockThin;endFill=1;" target="step1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="step1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;shadow=1;arcSize=10;verticalAlign=top;spacingTop=5;strokeWidth=2;" value="&lt;font style=&quot;font-size: 15px;&quot;&gt;&lt;b&gt;🔍 Step 1: AI 分析引擎&lt;/b&gt;&lt;/font&gt;&lt;hr&gt;&lt;font style=&quot;font-size: 12px;&quot;&gt;① 识别游戏引擎类型&lt;br&gt;② 提取配置参数&lt;br&gt;③ 扫描资源文件&lt;br&gt;④ 分析关卡结构&lt;br&gt;⑤ 输出归元可行性评分&lt;/font&gt;" vertex="1">
+          <mxGeometry height="160" width="500" x="250" y="200" as="geometry" />
+        </mxCell>
+        <mxCell id="a2" edge="1" parent="1" source="step1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#6c8ebf;strokeWidth=3;endArrow=blockThin;endFill=1;" target="output1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="output1" parent="1" style="shape=document;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=0.15;fillColor=#fff2cc;strokeColor=#d6b656;shadow=1;strokeWidth=1;" value="&lt;font style=&quot;font-size: 13px;&quot;&gt;&lt;b&gt;📄 game-analysis.json&lt;/b&gt;&lt;/font&gt;&lt;br&gt;&lt;font style=&quot;font-size: 10px;&quot; color=&quot;#666&quot;&gt;引擎类型 · 配置清单 · 资源列表 · 可行性评分&lt;/font&gt;" vertex="1">
+          <mxGeometry height="80" width="400" x="300" y="410" as="geometry" />
+        </mxCell>
+        <mxCell id="a3" edge="1" parent="1" source="output1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#82b366;strokeWidth=3;endArrow=blockThin;endFill=1;" target="step2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="step2" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;shadow=1;arcSize=10;verticalAlign=top;spacingTop=5;strokeWidth=2;" value="&lt;font style=&quot;font-size: 15px;&quot;&gt;&lt;b&gt;⚙️ Step 2: AI 标准化引擎&lt;/b&gt;&lt;/font&gt;&lt;hr&gt;&lt;font style=&quot;font-size: 12px;&quot;&gt;① 选择标准化策略&lt;br&gt;② 重构目录结构&lt;br&gt;③ 配置外提（config.json）&lt;br&gt;④ 生成资源清单&lt;br&gt;⑤ 生成 CLAUDE.md 项目文档&lt;/font&gt;" vertex="1">
+          <mxGeometry height="160" width="500" x="250" y="540" as="geometry" />
+        </mxCell>
+        <mxCell id="a4" edge="1" parent="1" source="step2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#82b366;strokeWidth=3;endArrow=blockThin;endFill=1;" target="output2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="output2" parent="1" style="shape=document;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=0.15;fillColor=#fff2cc;strokeColor=#d6b656;shadow=1;strokeWidth=1;" value="&lt;font style=&quot;font-size: 13px;&quot;&gt;&lt;b&gt;📁 标准化游戏项目&lt;/b&gt;&lt;/font&gt;&lt;br&gt;&lt;font style=&quot;font-size: 10px;&quot; color=&quot;#666&quot;&gt;统一目录 · 配置外提 · 资源清单 · 项目文档&lt;/font&gt;" vertex="1">
+          <mxGeometry height="80" width="400" x="300" y="750" as="geometry" />
+        </mxCell>
+        <mxCell id="a5" edge="1" parent="1" source="output2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#d6b656;strokeWidth=3;endArrow=blockThin;endFill=1;" target="step3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="step3" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;shadow=1;arcSize=10;verticalAlign=top;spacingTop=5;strokeWidth=2;" value="&lt;font style=&quot;font-size: 15px;&quot;&gt;&lt;b&gt;🔗 Step 3: 智能集成&lt;/b&gt;&lt;/font&gt;&lt;hr&gt;&lt;font style=&quot;font-size: 12px;&quot;&gt;① 注入广告 SDK（激励视频 / 插屏 / 横幅）&lt;br&gt;② 配置广告触发点&lt;br&gt;③ 集成智能分身系统&lt;/font&gt;&lt;div&gt;④配置游戏埋点&lt;/div&gt;" vertex="1">
+          <mxGeometry height="130" width="500" x="250" y="880" as="geometry" />
+        </mxCell>
+        <mxCell id="a6" edge="1" parent="1" source="step3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#b85450;strokeWidth=3;endArrow=blockThin;endFill=1;" target="final">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="final" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;shadow=1;arcSize=15;strokeWidth=3;" value="&lt;font style=&quot;font-size: 18px;&quot;&gt;&lt;b&gt;🎮 归元游戏&lt;/b&gt;&lt;/font&gt;&lt;br&gt;&lt;font style=&quot;font-size: 14px;&quot;&gt;AI 原生智能广告游戏&lt;/font&gt;&lt;hr&gt;&lt;font style=&quot;font-size: 11px;&quot;&gt;✅ AI原生结构 &amp;nbsp; ✅ 广告植入 &amp;nbsp; ✅ 分身集成 &amp;nbsp; ✅ 数据采集&lt;/font&gt;&lt;div&gt;&lt;font style=&quot;font-size: 11px;&quot;&gt;&lt;br&gt;&lt;/font&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="110" width="500" x="250" y="1060" as="geometry" />
+        </mxCell>
+        <mxCell id="sideNote1" parent="1" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fillColor=none;strokeColor=none;" value="&lt;font style=&quot;font-size: 10px;&quot; color=&quot;#4472C4&quot;&gt;Claude Skill:&lt;br&gt;game-analyze&lt;/font&gt;" vertex="1">
+          <mxGeometry height="40" width="100" x="770" y="255" as="geometry" />
+        </mxCell>
+        <mxCell id="sideNote2" parent="1" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fillColor=none;strokeColor=none;" value="&lt;font style=&quot;font-size: 10px;&quot; color=&quot;#548235&quot;&gt;Claude Skill:&lt;br&gt;game-normalize&lt;/font&gt;" vertex="1">
+          <mxGeometry height="40" width="100" x="770" y="595" as="geometry" />
+        </mxCell>
+        <mxCell id="phase1" parent="1" style="text;html=1;align=right;verticalAlign=middle;whiteSpace=wrap;rounded=0;fillColor=none;strokeColor=none;rotation=-90;" value="&lt;font style=&quot;font-size: 11px;&quot; color=&quot;#4472C4&quot;&gt;&lt;b&gt;分析阶段&lt;/b&gt;&lt;/font&gt;" vertex="1">
+          <mxGeometry height="30" width="100" x="140" y="270" as="geometry" />
+        </mxCell>
+        <mxCell id="phase2" parent="1" style="text;html=1;align=right;verticalAlign=middle;whiteSpace=wrap;rounded=0;fillColor=none;strokeColor=none;rotation=-90;" value="&lt;font style=&quot;font-size: 11px;&quot; color=&quot;#548235&quot;&gt;&lt;b&gt;标准化阶段&lt;/b&gt;&lt;/font&gt;" vertex="1">
+          <mxGeometry height="30" width="100" x="140" y="610" as="geometry" />
+        </mxCell>
+        <mxCell id="phase3" parent="1" style="text;html=1;align=right;verticalAlign=middle;whiteSpace=wrap;rounded=0;fillColor=none;strokeColor=none;rotation=-90;" value="&lt;font style=&quot;font-size: 11px;&quot; color=&quot;#BF8F00&quot;&gt;&lt;b&gt;集成阶段&lt;/b&gt;&lt;/font&gt;" vertex="1">
+          <mxGeometry height="30" width="100" x="140" y="920" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

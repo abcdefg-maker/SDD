@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<!--
+    Happy Match - Main Page
+    Version: 1.3.3
+    Last Updated: 2026-01-06
+    Changelog:
+    - v1.3.3: Updated title image with cache busting enabled
+    - v1.3.2: Changed default server port to 8083, added cache busting for assets
+    - v1.3.1: English localization complete (game text, comments, launch scripts)
+    - v1.3.0: Initial English translation of game interface text
+
+    Instructions: Please access this file through an HTTP server, do not open it directly
+    Launch: Run start.sh (Mac/Linux) or start.bat (Windows)
+-->
+<html class="SG-game-show" style="background:none;background-color:transparent; width:100%;">
+
+<head>
+    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    <meta charset="UTF-8">
+
+    <!-- Performance Timer - Used to track page load time -->
+    <script type="text/javascript">
+        var SpilGamesBrandTimer = +new Date(),
+            _SPTimer = {
+                w: {},
+                start: function(a) {
+                    this.w[(a || "_")] = +new Date()
+                },
+                end: function(a) {
+                    window._gaq = window._gaq || [], a = a || "_";
+                    if (this.w[a]) {}
+                }
+            };
+        _SPTimer.start('pageLoad');
+    </script>
+
+    <!-- Page Meta Information -->
+    <meta http-equiv="Content-Type" content="text/html">
+    <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
+    <meta http-equiv="Pragma" content="no-cache">
+    <meta http-equiv="Expires" content="0">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="robots" content="index,follow">
+    <meta name="apple-touch-fullscreen" content="yes">
+    <meta name="description" content="">
+    <title>Happy Match</title>
+
+    <!-- Favicon Settings - Prevents browser favicon.ico errors -->
+    <link rel="icon" type="image/x-icon" href="favicon.ico">
+    <link rel="shortcut icon" type="image/x-icon" href="favicon.ico">
+
+    <!-- Error Handling - Captures and ignores common browser errors -->
+    <script type="text/javascript">
+        window.addEventListener('unhandledrejection', function(event) {
+            // Capture AbortError (resource loading aborted)
+            if (event.reason && event.reason.name === 'AbortError') {
+                event.preventDefault();
+                console.log('AbortError captured and ignored');
+                return;
+            }
+            // Capture NotAllowedError (audio autoplay blocked)
+            if (event.reason && (event.reason.name === 'NotAllowedError' ||
+                event.reason.toString().includes('NotAllowedError'))) {
+                event.preventDefault();
+                console.log('Audio autoplay blocked - this is normal. Click the music button to play.');
+                return;
+            }
+        });
+
+        // Additional error capture - Prevents any unhandled Promise rejection
+        window.onerror = function(message, source, lineno, colno, error) {
+            if (message && message.includes('NotAllowedError')) {
+                console.log('Audio autoplay blocked - suppressed');
+                return true;
+            }
+        };
+    </script>
+
+    <!-- Global Styles -->
+    <style type="text/css">
+        /* Reset padding and margin for all elements */
+        * {
+            padding: 0px;
+            margin: 0px;
+            cursor: default;
+        }
+
+        /* Page font settings */
+        body {
+            font: 12px/20px Palatino;
+        }
+    </style>
+
+</head>
+
+<body>
+    <!-- Game Container - Game screen will be rendered in this div -->
+    <div id="spilgames-root"></div>
+
+    <!-- Game Main Logic - Contains all game code and configuration -->
+    <script type="text/javascript" src="./SeaTreasureMatch_files/game.min.js?v=1.3.7"></script>
+</body>
+
+<!-- Hidden Area - Originally used for tracking code, now removed -->
+<div style="display:none;">
+    <script type="text/javascript">
+        // Original CNZZ and Baidu analytics code removed to avoid external script loading errors
+    </script>
+</div>
+
+</html>

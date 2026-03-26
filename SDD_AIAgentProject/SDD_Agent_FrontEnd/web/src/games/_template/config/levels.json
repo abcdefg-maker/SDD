@@ -1,0 +1,23 @@
+{
+  "_comment": "关卡配置 — 每关一个对象，新增关卡追加到 levels 数组",
+  "levels": [
+    {
+      "id": 1,
+      "name": "第1关",
+      "time_limit": 60,
+      "target_score": 100,
+      "grid_size": 5,
+      "element_types": 4,
+      "special_rules": {}
+    },
+    {
+      "id": 2,
+      "name": "第2关",
+      "time_limit": 55,
+      "target_score": 200,
+      "grid_size": 5,
+      "element_types": 5,
+      "special_rules": {}
+    }
+  ]
+}

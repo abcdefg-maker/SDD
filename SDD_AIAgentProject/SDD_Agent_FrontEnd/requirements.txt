@@ -1,0 +1,16 @@
+fastapi
+uvicorn
+requests
+httpx
+arrow
+openai
+anthropic
+pymysql
+google-genai
+Pillow
+sqlalchemy[asyncio]>=2.0
+aiomysql>=0.2
+alembic>=1.13
+PyJWT>=2.8
+passlib[bcrypt]>=1.7
+python-multipart>=0.0.9

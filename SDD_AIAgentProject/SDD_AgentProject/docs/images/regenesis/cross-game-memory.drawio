@@ -1,0 +1,84 @@
+<mxfile host="Electron" agent="Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) draw.io/29.3.0 Chrome/140.0.7339.249 Electron/38.7.2 Safari/537.36" version="29.3.0">
+  <diagram id="cross-game-memory" name="跨游戏记忆">
+    <mxGraphModel dx="1473" dy="883" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1400" pageHeight="550" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title" parent="1" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" value="&lt;font style=&quot;font-size:20px;&quot;&gt;&lt;b&gt;跨游戏记忆 — 分身画像持续进化&lt;/b&gt;&lt;/font&gt;" vertex="1">
+          <mxGeometry height="40" width="600" x="400" y="15" as="geometry" />
+        </mxCell>
+        <mxCell id="gameA" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;arcSize=10;shadow=1;verticalAlign=top;" value="&lt;font style=&quot;font-size:14px;&quot;&gt;&lt;b&gt;Game A — 消除类&lt;/b&gt;&lt;/font&gt;" vertex="1">
+          <mxGeometry height="50" width="320" x="60" y="22.5" as="geometry" />
+        </mxCell>
+        <mxCell id="obsA" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;arcSize=12;shadow=1;" value="&lt;font style=&quot;font-size:11px;&quot;&gt;&lt;b&gt;分身观察：&lt;/b&gt;&lt;br&gt;- 喜欢消除&lt;br&gt;- 耐心高&lt;br&gt;- 不喜欢时间压力&lt;/font&gt;" vertex="1">
+          <mxGeometry height="80" width="320" x="60" y="87.5" as="geometry" />
+        </mxCell>
+        <mxCell id="arrowA" edge="1" parent="1" source="obsA" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;strokeWidth=2;strokeColor=#7c3aed;" target="profileV1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="profileV1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e8dafc;strokeColor=#7c3aed;arcSize=12;shadow=1;" value="&lt;font style=&quot;font-size:12px;&quot; color=&quot;#7c3aed&quot;&gt;&lt;b&gt;画像 v1&lt;/b&gt;&lt;br&gt;消除 / 耐心 / 无压力&lt;/font&gt;" vertex="1">
+          <mxGeometry height="50" width="160" x="450" y="102.5" as="geometry" />
+        </mxCell>
+        <mxCell id="gameB" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;arcSize=10;shadow=1;verticalAlign=top;" value="&lt;font style=&quot;font-size:14px;&quot;&gt;&lt;b&gt;Game B — 跑酷类&lt;/b&gt;&lt;/font&gt;" vertex="1">
+          <mxGeometry height="50" width="320" x="370" y="190" as="geometry" />
+        </mxCell>
+        <mxCell id="obsB" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;arcSize=12;shadow=1;" value="&lt;font style=&quot;font-size:11px;&quot;&gt;&lt;b&gt;已知：&lt;/b&gt;消除 / 耐心&lt;br&gt;&lt;b&gt;新增观察：&lt;/b&gt;&lt;br&gt;- 跑酷玩不久&lt;br&gt;- 偏好慢节奏&lt;br&gt;- 喜欢收集&lt;/font&gt;" vertex="1">
+          <mxGeometry height="90" width="320" x="370" y="255" as="geometry" />
+        </mxCell>
+        <mxCell id="arrowB" edge="1" parent="1" source="obsB" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;strokeWidth=2;strokeColor=#7c3aed;" target="profileV2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="J_7v9SYnlO1qHRzH1HMH-1" edge="1" parent="1" source="profileV2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="obsC" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="profileV2" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e8dafc;strokeColor=#7c3aed;arcSize=12;shadow=1;" value="&lt;font style=&quot;font-size:12px;&quot; color=&quot;#7c3aed&quot;&gt;&lt;b&gt;画像 v2&lt;/b&gt;&lt;br&gt;消除 / 慢节奏 / 爱收集&lt;/font&gt;" vertex="1">
+          <mxGeometry height="50" width="180" x="750" y="205" as="geometry" />
+        </mxCell>
+        <mxCell id="gameC" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;arcSize=10;shadow=1;verticalAlign=top;" value="&lt;font style=&quot;font-size:14px;&quot;&gt;&lt;b&gt;Game C — 益智类&lt;/b&gt;&lt;/font&gt;" vertex="1">
+          <mxGeometry height="50" width="330" x="1020" y="117.5" as="geometry" />
+        </mxCell>
+        <mxCell id="obsC" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;arcSize=12;shadow=1;" value="&lt;font style=&quot;font-size:11px;&quot;&gt;&lt;b&gt;已知：&lt;/b&gt;消除 + 慢节奏 + 爱收集&lt;br&gt;&lt;br&gt;→ &lt;b&gt;直接推荐收集类益智游戏&lt;/b&gt;&lt;/font&gt;" vertex="1">
+          <mxGeometry height="70" width="330" x="1020" y="195" as="geometry" />
+        </mxCell>
+        <mxCell id="arrowC" edge="1" parent="1" source="profileV2" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;strokeWidth=2;strokeColor=#d6b656;" target="obsC">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="J_7v9SYnlO1qHRzH1HMH-3" connectable="0" parent="arrowC" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="推荐" vertex="1">
+          <mxGeometry relative="1" x="-0.0889" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="arrowV1toB" edge="1" parent="1" source="profileV1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;strokeWidth=2;strokeColor=#7c3aed;dashed=1;" target="gameB">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="conclusion" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fce4e4;strokeColor=#cc0000;arcSize=12;shadow=1;strokeWidth=2;" value="&lt;font style=&quot;font-size:14px;&quot; color=&quot;#cc0000&quot;&gt;&lt;b&gt;画像越精准 → 推荐越准确 → 转化率持续提升 → 竞争壁垒越深&lt;/b&gt;&lt;/font&gt;" vertex="1">
+          <mxGeometry height="50" width="840" x="280" y="440" as="geometry" />
+        </mxCell>
+        <mxCell id="flowArrow1" edge="1" parent="1" source="obsA" style="edgeStyle=orthogonalEdgeStyle;rounded=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;strokeWidth=2;strokeColor=#999;dashed=1;" target="conclusion">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="220" y="390" />
+              <mxPoint x="700" y="390" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="flowArrow2" edge="1" parent="1" source="obsB" style="edgeStyle=orthogonalEdgeStyle;rounded=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;strokeWidth=2;strokeColor=#999;dashed=1;" target="conclusion">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="530" y="393" />
+              <mxPoint x="700" y="393" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="flowArrow3" edge="1" parent="1" source="obsC" style="edgeStyle=orthogonalEdgeStyle;rounded=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;strokeWidth=2;strokeColor=#999;dashed=1;" target="conclusion">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1185" y="390" />
+              <mxPoint x="700" y="390" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

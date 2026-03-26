@@ -1,0 +1,96 @@
+<mxfile host="Electron" agent="Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) draw.io/29.3.0 Chrome/140.0.7339.249 Electron/38.7.2 Safari/537.36" version="29.3.0">
+  <diagram id="sdd-skill-agent" name="Skill+Agent混合架构">
+    <mxGraphModel dx="1234" dy="883" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1400" pageHeight="700" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title" parent="1" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" value="&lt;font style=&quot;font-size:22px;&quot;&gt;&lt;b&gt;SDD 开发引擎 — Skill + Agent 混合架构&lt;/b&gt;&lt;/font&gt;" vertex="1">
+          <mxGeometry height="40" width="700" x="350" y="15" as="geometry" />
+        </mxCell>
+        <mxCell id="human" parent="1" style="shape=ellipse;rounded=1;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;shadow=1;arcSize=12;perimeter=ellipsePerimeter;" value="&lt;font style=&quot;font-size:15px;&quot;&gt;&lt;b&gt;Human (Navigator)&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size:12px;&quot;&gt;&quot;我要做 XXX&quot;&lt;/font&gt;&lt;/font&gt;" vertex="1">
+          <mxGeometry height="70" width="260" x="585" y="70" as="geometry" />
+        </mxCell>
+        <mxCell id="skill-bg" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;shadow=1;arcSize=10;verticalAlign=top;strokeWidth=2;" value="&lt;font style=&quot;font-size:14px;&quot; color=&quot;#82b366&quot;&gt;&lt;b&gt;Skill 层（确定性编排）&lt;/b&gt;&lt;/font&gt;" vertex="1">
+          <mxGeometry height="120" width="930" x="250" y="190" as="geometry" />
+        </mxCell>
+        <mxCell id="h2s" edge="1" parent="1" source="human" style="edgeStyle=orthogonalEdgeStyle;rounded=1;strokeColor=#82b366;strokeWidth=2;" target="skill1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="skill1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;shadow=1;arcSize=12;" value="&lt;font style=&quot;font-size:12px;&quot;&gt;&lt;b&gt;sdd-task-create&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size:10px;&quot;&gt;需求 → 任务文件&lt;/font&gt;&lt;/font&gt;" vertex="1">
+          <mxGeometry height="55" width="220" x="605" y="222.5" as="geometry" />
+        </mxCell>
+        <mxCell id="skill3" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;shadow=1;arcSize=12;" value="&lt;font style=&quot;font-size:12px;&quot;&gt;&lt;b&gt;sdd-init&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size:10px;&quot;&gt;初始化 / 健康检查&lt;/font&gt;&lt;/font&gt;" vertex="1">
+          <mxGeometry height="55" width="220" x="300" y="222.5" as="geometry" />
+        </mxCell>
+        <mxCell id="s2a1" edge="1" parent="1" source="skill1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;strokeColor=#6c8ebf;strokeWidth=2;dashed=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="skill2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="agent-bg" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;shadow=1;arcSize=10;verticalAlign=top;strokeWidth=2;" value="&lt;font style=&quot;font-size:14px;&quot; color=&quot;#6c8ebf&quot;&gt;&lt;b&gt;Agent 层（自主执行）&lt;/b&gt;&lt;/font&gt;" vertex="1">
+          <mxGeometry height="280" width="1200" x="130" y="370" as="geometry" />
+        </mxCell>
+        <mxCell id="s2a3" edge="1" parent="1" source="skill2" style="edgeStyle=orthogonalEdgeStyle;rounded=1;strokeColor=#6c8ebf;strokeWidth=2;dashed=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" target="agent-pipeline">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1020" y="350" />
+              <mxPoint x="970" y="350" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="agent-pipeline" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;shadow=0;arcSize=10;verticalAlign=top;dashed=1;dashPattern=5 5;" value="&lt;font style=&quot;font-size:13px;&quot; color=&quot;#6c8ebf&quot;&gt;&lt;b&gt;开发流水线（串行）&lt;/b&gt;&lt;/font&gt;" vertex="1">
+          <mxGeometry height="210" width="600" x="670" y="405" as="geometry" />
+        </mxCell>
+        <mxCell id="ag1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;shadow=1;arcSize=12;" value="&lt;font style=&quot;font-size:12px;&quot;&gt;&lt;b&gt;审查&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size:10px;&quot;&gt;Review Agent&lt;/font&gt;&lt;/font&gt;" vertex="1">
+          <mxGeometry height="55" width="110" x="705" y="470" as="geometry" />
+        </mxCell>
+        <mxCell id="ag2" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;shadow=1;arcSize=12;" value="&lt;font style=&quot;font-size:12px;&quot;&gt;&lt;b&gt;测试&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size:10px;&quot;&gt;Test Agent&lt;/font&gt;&lt;/font&gt;" vertex="1">
+          <mxGeometry height="55" width="110" x="845" y="470" as="geometry" />
+        </mxCell>
+        <mxCell id="ag3" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;shadow=1;arcSize=12;" value="&lt;font style=&quot;font-size:12px;&quot;&gt;&lt;b&gt;编码&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size:10px;&quot;&gt;Code Agent&lt;/font&gt;&lt;/font&gt;" vertex="1">
+          <mxGeometry height="55" width="110" x="985" y="470" as="geometry" />
+        </mxCell>
+        <mxCell id="ag4" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;shadow=1;arcSize=12;" value="&lt;font style=&quot;font-size:12px;&quot;&gt;&lt;b&gt;部署&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size:10px;&quot;&gt;Deploy Agent&lt;/font&gt;&lt;/font&gt;" vertex="1">
+          <mxGeometry height="55" width="110" x="1125" y="470" as="geometry" />
+        </mxCell>
+        <mxCell id="pa1" edge="1" parent="1" source="ag1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;strokeColor=#6c8ebf;strokeWidth=2;" target="ag2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="pa2" edge="1" parent="1" source="ag2" style="edgeStyle=orthogonalEdgeStyle;rounded=1;strokeColor=#6c8ebf;strokeWidth=2;" target="ag3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="pa3" edge="1" parent="1" source="ag3" style="edgeStyle=orthogonalEdgeStyle;rounded=1;strokeColor=#6c8ebf;strokeWidth=2;" target="ag4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="serial-label" parent="1" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" value="&lt;font style=&quot;font-size:11px;&quot; color=&quot;#6c8ebf&quot;&gt;→ → → 串行执行&lt;/font&gt;" vertex="1">
+          <mxGeometry height="25" width="200" x="850" y="560" as="geometry" />
+        </mxCell>
+        <mxCell id="agent-patrol" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;shadow=0;arcSize=10;verticalAlign=top;dashed=1;dashPattern=5 5;" value="&lt;font style=&quot;font-size:13px;&quot; color=&quot;#6c8ebf&quot;&gt;&lt;b&gt;全局巡检（并行）&lt;/b&gt;&lt;/font&gt;" vertex="1">
+          <mxGeometry height="210" width="450" x="170" y="405" as="geometry" />
+        </mxCell>
+        <mxCell id="pg1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;shadow=1;arcSize=12;" value="&lt;font style=&quot;font-size:12px;&quot;&gt;&lt;b&gt;架构巡检&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size:10px;&quot;&gt;Arch Agent&lt;/font&gt;&lt;/font&gt;" vertex="1">
+          <mxGeometry height="50" width="130" x="200" y="445" as="geometry" />
+        </mxCell>
+        <mxCell id="pg2" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;shadow=1;arcSize=12;" value="&lt;font style=&quot;font-size:12px;&quot;&gt;&lt;b&gt;文档巡检&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size:10px;&quot;&gt;Doc Agent&lt;/font&gt;&lt;/font&gt;" vertex="1">
+          <mxGeometry height="50" width="130" x="450" y="445" as="geometry" />
+        </mxCell>
+        <mxCell id="pg3" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;shadow=1;arcSize=12;" value="&lt;font style=&quot;font-size:12px;&quot;&gt;&lt;b&gt;测试巡检&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size:10px;&quot;&gt;Test Agent&lt;/font&gt;&lt;/font&gt;" vertex="1">
+          <mxGeometry height="50" width="130" x="200" y="535" as="geometry" />
+        </mxCell>
+        <mxCell id="pg4" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;shadow=1;arcSize=12;" value="&lt;font style=&quot;font-size:12px;&quot;&gt;&lt;b&gt;运维巡检&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size:10px;&quot;&gt;Ops Agent&lt;/font&gt;&lt;/font&gt;" vertex="1">
+          <mxGeometry height="50" width="130" x="450" y="535" as="geometry" />
+        </mxCell>
+        <mxCell id="par-label" parent="1" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" value="&lt;font style=&quot;font-size:11px;&quot; color=&quot;#6c8ebf&quot;&gt;⇉ 并行执行&lt;/font&gt;" vertex="1">
+          <mxGeometry height="25" width="120" x="330" y="500" as="geometry" />
+        </mxCell>
+        <mxCell id="skill2" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;shadow=1;arcSize=12;" value="&lt;font style=&quot;font-size:12px;&quot;&gt;&lt;b&gt;sdd-task-run&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size:10px;&quot;&gt;执行流水线&lt;/font&gt;&lt;/font&gt;" vertex="1">
+          <mxGeometry height="55" width="220" x="910" y="222.5" as="geometry" />
+        </mxCell>
+        <mxCell id="gVl_BcNrFNBLk6eYIX_f-5" edge="1" parent="1" source="skill3" style="edgeStyle=orthogonalEdgeStyle;rounded=1;strokeColor=#6c8ebf;strokeWidth=2;dashed=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="agent-patrol">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="385" y="340" as="sourcePoint" />
+            <mxPoint x="470" y="340" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

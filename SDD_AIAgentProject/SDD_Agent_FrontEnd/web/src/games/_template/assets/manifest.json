@@ -1,0 +1,41 @@
+{
+  "_comment": "资源清单 — Claude Code 的索引，游戏代码的加载列表，修改时的约束规范",
+  "assets": [
+    {
+      "id": "background_main",
+      "path": "images/backgrounds/background.png",
+      "category": "background",
+      "description": "游戏主背景",
+      "replaceable": true,
+      "constraints": {
+        "format": ["png", "jpg"],
+        "recommended_size": "320x480",
+        "transparent_bg": false
+      }
+    },
+    {
+      "id": "tile_0",
+      "path": "images/tiles/tile_0.png",
+      "category": "game-element",
+      "description": "游戏元素 0",
+      "replaceable": true,
+      "constraints": {
+        "format": ["png"],
+        "recommended_size": "64x64",
+        "transparent_bg": true
+      }
+    },
+    {
+      "id": "btn_start",
+      "path": "images/ui/btn_start.png",
+      "category": "ui",
+      "description": "开始按钮",
+      "replaceable": true,
+      "constraints": {
+        "format": ["png"],
+        "recommended_size": "120x40",
+        "transparent_bg": true
+      }
+    }
+  ]
+}

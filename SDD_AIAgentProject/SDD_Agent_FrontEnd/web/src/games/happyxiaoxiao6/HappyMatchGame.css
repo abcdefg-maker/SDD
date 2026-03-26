@@ -1,0 +1,67 @@
+.happymatch-game {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(135deg, #1a1a2e 0%, #16213e 50%, #0f3460 100%);
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 20px;
+  color: #fff;
+}
+
+.happymatch-header {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  margin-bottom: 20px;
+  width: 100%;
+  max-width: 900px;
+}
+
+.happymatch-title {
+  font-size: 2rem;
+  margin: 0;
+  text-shadow: 0 0 20px rgba(255, 255, 255, 0.3);
+  background: linear-gradient(90deg, #48dbfb, #ff9ff3, #feca57);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  flex: 1;
+  text-align: center;
+}
+
+.happymatch-btn-back {
+  padding: 12px 24px;
+  font-size: 1rem;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  font-weight: bold;
+  color: white;
+  background: linear-gradient(135deg, #636e72, #2d3436);
+}
+
+.happymatch-btn-back:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 5px 20px rgba(45, 52, 54, 0.4);
+}
+
+.happymatch-container {
+  background: rgba(255, 255, 255, 0.05);
+  border-radius: 20px;
+  padding: 10px;
+  backdrop-filter: blur(10px);
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.3);
+  width: 100%;
+  max-width: 900px;
+  aspect-ratio: 16 / 10;
+}
+
+.happymatch-iframe {
+  width: 100%;
+  height: 100%;
+  border: none;
+  border-radius: 15px;
+  background: #000;
+}

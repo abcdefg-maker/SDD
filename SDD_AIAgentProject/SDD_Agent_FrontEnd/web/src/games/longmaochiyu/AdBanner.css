@@ -1,0 +1,101 @@
+/* React 版广告横幅组件样式 */
+.ad-banner-react {
+  display: flex;
+  align-items: center;
+  width: 100%;
+  max-width: 450px;
+  height: 106px;
+  background: #ffffff;
+  border: 2px solid #5b9bd5;
+  border-radius: 0 0 10px 10px;
+  padding: 10px 15px;
+  box-sizing: border-box;
+  cursor: pointer;
+  transition: transform 0.2s, box-shadow 0.2s;
+  /* 延迟显示，等待布局稳定 */
+  animation: adFadeIn 0.15s ease-out forwards;
+  opacity: 0;
+}
+
+@keyframes adFadeIn {
+  0% {
+    opacity: 0;
+  }
+  100% {
+    opacity: 1;
+  }
+}
+
+.ad-banner-react:hover {
+  transform: scale(1.02);
+  box-shadow: 0 4px 15px rgba(91, 155, 213, 0.3);
+}
+
+.ad-banner-react:active {
+  transform: scale(0.98);
+}
+
+/* 左侧箭头 */
+.ad-banner-react-arrow {
+  font-size: 18px;
+  color: #999;
+  margin-right: 8px;
+  font-weight: bold;
+}
+
+/* 游戏图标 */
+.ad-banner-react-icon {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin-right: 12px;
+  border: 2px solid #eee;
+  flex-shrink: 0;
+}
+
+/* 文字内容区域 */
+.ad-banner-react-content {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  min-width: 0;
+}
+
+/* 游戏名称 */
+.ad-banner-react-title {
+  font-size: 16px;
+  font-weight: bold;
+  color: #333333;
+  margin-bottom: 2px;
+  font-family: Arial, sans-serif;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+/* 副标题 */
+.ad-banner-react-subtitle {
+  font-size: 12px;
+  color: #e6a23c;
+  font-family: Arial, sans-serif;
+  line-height: 1.2;
+}
+
+.ad-banner-react-score {
+  font-weight: bold;
+}
+
+/* GO 按钮 */
+.ad-banner-react-button {
+  background: #e6a23c;
+  color: white;
+  font-size: 14px;
+  font-weight: bold;
+  padding: 8px 16px;
+  border-radius: 8px;
+  margin-left: 10px;
+  flex-shrink: 0;
+  font-family: Arial, sans-serif;
+}

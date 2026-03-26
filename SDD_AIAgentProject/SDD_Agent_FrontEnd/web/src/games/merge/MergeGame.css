@@ -1,0 +1,233 @@
+.merge-game {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(135deg, #1a1a2e 0%, #16213e 50%, #0f3460 100%);
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 20px;
+  color: #fff;
+}
+
+.merge-title {
+  font-size: 2.5rem;
+  margin-bottom: 10px;
+  text-shadow: 0 0 20px rgba(255, 255, 255, 0.3);
+  background: linear-gradient(90deg, #ff6b6b, #feca57, #48dbfb, #ff9ff3);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.merge-game-info {
+  display: flex;
+  gap: 30px;
+  margin-bottom: 20px;
+}
+
+.merge-score-box {
+  background: rgba(255, 255, 255, 0.1);
+  padding: 15px 30px;
+  border-radius: 15px;
+  text-align: center;
+  backdrop-filter: blur(10px);
+}
+
+.merge-score-box label {
+  font-size: 0.9rem;
+  opacity: 0.8;
+}
+
+.merge-score-box .merge-value {
+  font-size: 1.8rem;
+  font-weight: bold;
+  color: #feca57;
+}
+
+.merge-game-container {
+  background: rgba(255, 255, 255, 0.05);
+  border-radius: 20px;
+  padding: 20px;
+  backdrop-filter: blur(10px);
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.3);
+}
+
+.merge-grid {
+  display: grid;
+  grid-template-columns: repeat(5, 80px);
+  grid-template-rows: repeat(5, 80px);
+  gap: 10px;
+  background: rgba(0, 0, 0, 0.3);
+  padding: 15px;
+  border-radius: 15px;
+}
+
+.merge-cell {
+  width: 80px;
+  height: 80px;
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 2.5rem;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  user-select: none;
+}
+
+.merge-cell:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 20px rgba(255, 255, 255, 0.2);
+}
+
+.merge-cell.selected {
+  box-shadow: 0 0 25px rgba(255, 215, 0, 0.8);
+  transform: scale(1.1);
+}
+
+.merge-cell.merging {
+  animation: merge-anim 0.3s ease;
+}
+
+@keyframes merge-anim {
+  0% { transform: scale(1); }
+  50% { transform: scale(1.3); }
+  100% { transform: scale(1); }
+}
+
+@keyframes spawn-anim {
+  0% { transform: scale(0); opacity: 0; }
+  100% { transform: scale(1); opacity: 1; }
+}
+
+.merge-cell.spawn {
+  animation: spawn-anim 0.3s ease;
+}
+
+.merge-controls {
+  margin-top: 20px;
+  display: flex;
+  gap: 15px;
+}
+
+.merge-btn {
+  padding: 12px 30px;
+  font-size: 1rem;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  font-weight: bold;
+  color: white;
+}
+
+.merge-btn-restart {
+  background: linear-gradient(135deg, #ff6b6b, #ee5a24);
+}
+
+.merge-btn-restart:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 5px 20px rgba(238, 90, 36, 0.4);
+}
+
+.merge-btn-add {
+  background: linear-gradient(135deg, #1dd1a1, #10ac84);
+}
+
+.merge-btn-add:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 5px 20px rgba(16, 172, 132, 0.4);
+}
+
+.merge-btn-back {
+  background: linear-gradient(135deg, #636e72, #2d3436);
+}
+
+.merge-btn-back:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 5px 20px rgba(45, 52, 54, 0.4);
+}
+
+.merge-instructions {
+  margin-top: 25px;
+  background: rgba(255, 255, 255, 0.05);
+  padding: 20px;
+  border-radius: 15px;
+  max-width: 450px;
+  text-align: center;
+}
+
+.merge-instructions h3 {
+  margin-bottom: 10px;
+  color: #48dbfb;
+}
+
+.merge-instructions p {
+  font-size: 0.9rem;
+  opacity: 0.8;
+  line-height: 1.6;
+}
+
+.merge-evolution-chart {
+  margin-top: 20px;
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.merge-evolution-item {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  background: rgba(255, 255, 255, 0.1);
+  padding: 5px 10px;
+  border-radius: 8px;
+  font-size: 0.9rem;
+}
+
+.merge-evolution-item span {
+  font-size: 1.5rem;
+}
+
+.merge-game-over {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.8);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 100;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.3s ease;
+}
+
+.merge-game-over.show {
+  opacity: 1;
+  pointer-events: auto;
+}
+
+.merge-game-over-content {
+  background: linear-gradient(135deg, #2d3436, #1a1a2e);
+  padding: 40px;
+  border-radius: 20px;
+  text-align: center;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.5);
+}
+
+.merge-game-over-content h2 {
+  font-size: 2rem;
+  margin-bottom: 15px;
+  color: #ff6b6b;
+}
+
+.merge-final-score {
+  font-size: 3rem;
+  color: #feca57;
+  margin-bottom: 20px;
+}

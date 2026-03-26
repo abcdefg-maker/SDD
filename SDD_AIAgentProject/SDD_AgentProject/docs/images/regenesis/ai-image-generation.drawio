@@ -1,0 +1,49 @@
+<mxfile host="Electron" agent="Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) draw.io/29.3.0 Chrome/140.0.7339.249 Electron/38.7.2 Safari/537.36" version="29.3.0">
+  <diagram id="ai-image-generation" name="图片素材AI生成流程">
+    <mxGraphModel dx="1234" dy="883" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1200" pageHeight="400" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title" parent="1" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" value="&lt;font style=&quot;font-size:20px;&quot;&gt;&lt;b&gt;图片素材 AI 生成流程&lt;/b&gt;&lt;/font&gt;" vertex="1">
+          <mxGeometry height="35" width="440" x="390" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="input" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;shadow=1;arcSize=15;strokeWidth=2;" value="&lt;span style=&quot;font-size: 14px;&quot;&gt;&lt;b&gt;对话&lt;/b&gt;&lt;/span&gt;&lt;br&gt;&lt;font style=&quot;font-size: 11px;&quot; color=&quot;#666666&quot;&gt;&quot;把方块换成水果风格&quot;&lt;/font&gt;" vertex="1">
+          <mxGeometry height="80" width="200" x="60" y="155" as="geometry" />
+        </mxCell>
+        <mxCell id="a1" edge="1" parent="1" source="input" style="edgeStyle=orthogonalEdgeStyle;rounded=1;strokeColor=#6c8ebf;strokeWidth=2;" target="gemini">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="gemini" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;shadow=1;arcSize=12;strokeWidth=2;verticalAlign=top;" value="&lt;font style=&quot;font-size:14px;&quot;&gt;&lt;b&gt;Gemini AI 生成引擎&lt;/b&gt;&lt;/font&gt;" vertex="1">
+          <mxGeometry height="140" width="320" x="340" y="125" as="geometry" />
+        </mxCell>
+        <mxCell id="gm1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;shadow=1;arcSize=10;" value="&lt;span style=&quot;font-size: 10px;&quot;&gt;需求分析&lt;/span&gt;" vertex="1">
+          <mxGeometry height="35" width="85" x="355" y="177.5" as="geometry" />
+        </mxCell>
+        <mxCell id="gm2" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;shadow=1;arcSize=10;" value="&lt;font style=&quot;font-size:10px;&quot;&gt;任务生成&lt;/font&gt;" vertex="1">
+          <mxGeometry height="35" width="85" x="458" y="177.5" as="geometry" />
+        </mxCell>
+        <mxCell id="gm3" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;shadow=1;arcSize=10;" value="&lt;font style=&quot;font-size:10px;&quot;&gt;图片生成&lt;/font&gt;" vertex="1">
+          <mxGeometry height="35" width="85" x="560" y="177.5" as="geometry" />
+        </mxCell>
+        <mxCell id="gma1" edge="1" parent="1" source="gm1" style="rounded=1;strokeColor=#6c8ebf;strokeWidth=1;" target="gm2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="gma2" edge="1" parent="1" source="gm2" style="rounded=1;strokeColor=#6c8ebf;strokeWidth=1;" target="gm3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="a2" edge="1" parent="1" source="gemini" style="edgeStyle=orthogonalEdgeStyle;rounded=1;strokeColor=#82b366;strokeWidth=2;" target="replace">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="replace" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;shadow=1;arcSize=15;strokeWidth=2;" value="&lt;font style=&quot;font-size:14px;&quot;&gt;&lt;b&gt;替换到 assets&lt;/b&gt;&lt;/font&gt;&lt;br&gt;&lt;font style=&quot;font-size:11px;&quot; color=&quot;#666666&quot;&gt;覆盖原有素材文件&lt;/font&gt;" vertex="1">
+          <mxGeometry height="80" width="180" x="740" y="155" as="geometry" />
+        </mxCell>
+        <mxCell id="a3" edge="1" parent="1" source="replace" style="edgeStyle=orthogonalEdgeStyle;rounded=1;strokeColor=#82b366;strokeWidth=2;" target="output">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="output" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;shadow=1;arcSize=15;strokeWidth=2;" value="&lt;font style=&quot;font-size:14px;&quot;&gt;&lt;b&gt;游戏自动使用&lt;/b&gt;&lt;/font&gt;&lt;br&gt;&lt;font style=&quot;font-size:11px;&quot; color=&quot;#666666&quot;&gt;配置驱动，无需改代码&lt;/font&gt;" vertex="1">
+          <mxGeometry height="80" width="180" x="990" y="155" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

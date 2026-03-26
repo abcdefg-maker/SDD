@@ -1,0 +1,94 @@
+<mxfile host="Electron" agent="Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) draw.io/29.3.0 Chrome/140.0.7339.249 Electron/38.7.2 Safari/537.36" version="29.3.0">
+  <diagram id="guiyuan-problem-solution" name="归元核心问题与解决">
+    <mxGraphModel dx="1234" dy="883" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1400" pageHeight="500" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title" parent="1" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" value="&lt;font style=&quot;font-size:22px;&quot;&gt;&lt;b&gt;游戏归元 — 核心问题与解决&lt;/b&gt;&lt;/font&gt;" vertex="1">
+          <mxGeometry height="40" width="600" x="400" y="10" as="geometry" />
+        </mxCell>
+        <mxCell id="left-title" parent="1" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" value="&lt;font style=&quot;font-size:16px;&quot; color=&quot;#b85450&quot;&gt;&lt;b&gt;传统方式&lt;/b&gt;&lt;/font&gt;" vertex="1">
+          <mxGeometry height="30" width="200" x="330" y="50" as="geometry" />
+        </mxCell>
+        <mxCell id="t1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;shadow=1;arcSize=12;" value="&lt;font style=&quot;font-size:11px;&quot;&gt;&lt;b&gt;程序员读代码&lt;/b&gt;&lt;br&gt;1 天&lt;/font&gt;" vertex="1">
+          <mxGeometry height="42" width="240" x="310" y="90" as="geometry" />
+        </mxCell>
+        <mxCell id="t2" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;shadow=1;arcSize=12;" value="&lt;font style=&quot;font-size:11px;&quot;&gt;&lt;b&gt;理解游戏逻辑&lt;/b&gt;&lt;br&gt;1 天&lt;/font&gt;" vertex="1">
+          <mxGeometry height="42" width="240" x="310" y="145" as="geometry" />
+        </mxCell>
+        <mxCell id="t3" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;shadow=1;arcSize=12;" value="&lt;font style=&quot;font-size:11px;&quot;&gt;&lt;b&gt;手工改配置&lt;/b&gt;&lt;br&gt;1 天&lt;/font&gt;" vertex="1">
+          <mxGeometry height="42" width="240" x="310" y="200" as="geometry" />
+        </mxCell>
+        <mxCell id="t4" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;shadow=1;arcSize=12;" value="&lt;font style=&quot;font-size:11px;&quot;&gt;&lt;b&gt;手工植广告&lt;/b&gt;&lt;br&gt;1 天&lt;/font&gt;" vertex="1">
+          <mxGeometry height="42" width="240" x="310" y="255" as="geometry" />
+        </mxCell>
+        <mxCell id="t5" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;shadow=1;arcSize=12;" value="&lt;font style=&quot;font-size:11px;&quot;&gt;&lt;b&gt;手工测试&lt;/b&gt;&lt;br&gt;1 天&lt;/font&gt;" vertex="1">
+          <mxGeometry height="42" width="240" x="310" y="310" as="geometry" />
+        </mxCell>
+        <mxCell id="ta1" edge="1" parent="1" source="t1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;strokeColor=#b85450;strokeWidth=1;" target="t2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ta2" edge="1" parent="1" source="t2" style="edgeStyle=orthogonalEdgeStyle;rounded=1;strokeColor=#b85450;strokeWidth=1;" target="t3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ta3" edge="1" parent="1" source="t3" style="edgeStyle=orthogonalEdgeStyle;rounded=1;strokeColor=#b85450;strokeWidth=1;" target="t4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ta4" edge="1" parent="1" source="t4" style="edgeStyle=orthogonalEdgeStyle;rounded=1;strokeColor=#b85450;strokeWidth=1;" target="t5">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="t-total" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;shadow=1;arcSize=12;strokeWidth=2;" value="&lt;font style=&quot;font-size:13px;&quot; color=&quot;#b85450&quot;&gt;&lt;b&gt;5-7 天&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size:11px;&quot;&gt;需要程序员全程参与&lt;/font&gt;&lt;/font&gt;" vertex="1">
+          <mxGeometry height="50" width="200" x="330" y="380" as="geometry" />
+        </mxCell>
+        <mxCell id="ta5" edge="1" parent="1" source="t5" style="edgeStyle=orthogonalEdgeStyle;rounded=1;strokeColor=#b85450;strokeWidth=2;" target="t-total">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="vs-line" edge="1" parent="1" style="endArrow=none;dashed=1;html=1;strokeColor=#999999;strokeWidth=2;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="700" y="60" as="sourcePoint" />
+            <mxPoint x="700" y="460" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="vs" parent="1" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fillColor=#FFFFFF;" value="&lt;font style=&quot;font-size:30px;&quot; color=&quot;#999999&quot;&gt;&lt;b&gt;VS&lt;/b&gt;&lt;/font&gt;" vertex="1">
+          <mxGeometry height="50" width="80" x="660" y="230" as="geometry" />
+        </mxCell>
+        <mxCell id="right-title" parent="1" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" value="&lt;font style=&quot;font-size:16px;&quot; color=&quot;#82b366&quot;&gt;&lt;b&gt;归元方式&lt;/b&gt;&lt;/font&gt;" vertex="1">
+          <mxGeometry height="30" width="200" x="870" y="50" as="geometry" />
+        </mxCell>
+        <mxCell id="g1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;shadow=1;arcSize=12;" value="&lt;font style=&quot;font-size:11px;&quot;&gt;&lt;b&gt;AI 分析源码&lt;/b&gt;&lt;br&gt;分钟级&lt;/font&gt;" vertex="1">
+          <mxGeometry height="42" width="240" x="850" y="90" as="geometry" />
+        </mxCell>
+        <mxCell id="g2" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;shadow=1;arcSize=12;" value="&lt;font style=&quot;font-size:11px;&quot;&gt;&lt;b&gt;自动提取 Spec&lt;/b&gt;&lt;br&gt;分钟级&lt;/font&gt;" vertex="1">
+          <mxGeometry height="42" width="240" x="850" y="145" as="geometry" />
+        </mxCell>
+        <mxCell id="g3" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;shadow=1;arcSize=12;" value="&lt;font style=&quot;font-size:11px;&quot;&gt;&lt;b&gt;AI 重构标准结构&lt;/b&gt;&lt;br&gt;分钟级&lt;/font&gt;" vertex="1">
+          <mxGeometry height="42" width="240" x="850" y="200" as="geometry" />
+        </mxCell>
+        <mxCell id="g4" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;shadow=1;arcSize=12;" value="&lt;font style=&quot;font-size:11px;&quot;&gt;&lt;b&gt;自动注入广告+分身+采集&lt;/b&gt;&lt;br&gt;分钟级&lt;/font&gt;" vertex="1">
+          <mxGeometry height="42" width="240" x="850" y="255" as="geometry" />
+        </mxCell>
+        <mxCell id="g5" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;shadow=1;arcSize=12;" value="&lt;font style=&quot;font-size:11px;&quot;&gt;&lt;b&gt;AI 自动验证&lt;/b&gt;&lt;br&gt;分钟级&lt;/font&gt;" vertex="1">
+          <mxGeometry height="42" width="240" x="850" y="310" as="geometry" />
+        </mxCell>
+        <mxCell id="ga1" edge="1" parent="1" source="g1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;strokeColor=#82b366;strokeWidth=1;" target="g2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ga2" edge="1" parent="1" source="g2" style="edgeStyle=orthogonalEdgeStyle;rounded=1;strokeColor=#82b366;strokeWidth=1;" target="g3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ga3" edge="1" parent="1" source="g3" style="edgeStyle=orthogonalEdgeStyle;rounded=1;strokeColor=#82b366;strokeWidth=1;" target="g4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ga4" edge="1" parent="1" source="g4" style="edgeStyle=orthogonalEdgeStyle;rounded=1;strokeColor=#82b366;strokeWidth=1;" target="g5">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="g-total" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;shadow=1;arcSize=12;strokeWidth=2;" value="&lt;font style=&quot;font-size:13px;&quot; color=&quot;#82b366&quot;&gt;&lt;b&gt;1 小时内&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size:11px;&quot;&gt;运营 Review 即可&lt;/font&gt;&lt;/font&gt;" vertex="1">
+          <mxGeometry height="50" width="200" x="870" y="380" as="geometry" />
+        </mxCell>
+        <mxCell id="ga5" edge="1" parent="1" source="g5" style="edgeStyle=orthogonalEdgeStyle;rounded=1;strokeColor=#82b366;strokeWidth=2;" target="g-total">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

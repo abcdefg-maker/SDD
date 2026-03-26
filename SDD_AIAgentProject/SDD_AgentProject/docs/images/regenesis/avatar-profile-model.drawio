@@ -1,0 +1,78 @@
+<mxfile host="Electron" agent="Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) draw.io/29.3.0 Chrome/140.0.7339.249 Electron/38.7.2 Safari/537.36" version="29.3.0">
+  <diagram id="avatar-profile-model" name="分身画像三层人格模型">
+    <mxGraphModel dx="1234" dy="883" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1400" pageHeight="550" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <!-- Title -->
+        <mxCell id="title" value="&lt;font style=&quot;font-size:20px;&quot;&gt;&lt;b&gt;分身画像 — 三层人格模型&lt;/b&gt;&lt;/font&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="460" y="20" width="480" height="40" as="geometry" />
+        </mxCell>
+        <!-- L1 基础身份 Layer Background -->
+        <mxCell id="l1bg" value="" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;arcSize=10;shadow=1;opacity=40;" vertex="1" parent="1">
+          <mxGeometry x="60" y="75" width="1280" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="l1label" value="&lt;font style=&quot;font-size:14px;&quot;&gt;&lt;b&gt;L1 基础身份&lt;/b&gt;&lt;/font&gt;" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontColor=#1a3d6e;" vertex="1" parent="1">
+          <mxGeometry x="75" y="80" width="120" height="30" as="geometry" />
+        </mxCell>
+        <!-- L1 boxes -->
+        <mxCell id="l1b1" value="&lt;font style=&quot;font-size:12px;&quot;&gt;&lt;b&gt;姓名&lt;/b&gt;&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;arcSize=15;shadow=1;" vertex="1" parent="1">
+          <mxGeometry x="120" y="115" width="150" height="45" as="geometry" />
+        </mxCell>
+        <mxCell id="l1b2" value="&lt;font style=&quot;font-size:12px;&quot;&gt;&lt;b&gt;性别&lt;/b&gt;&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;arcSize=15;shadow=1;" vertex="1" parent="1">
+          <mxGeometry x="310" y="115" width="150" height="45" as="geometry" />
+        </mxCell>
+        <mxCell id="l1b3" value="&lt;font style=&quot;font-size:12px;&quot;&gt;&lt;b&gt;生日&lt;/b&gt;&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;arcSize=15;shadow=1;" vertex="1" parent="1">
+          <mxGeometry x="500" y="115" width="150" height="45" as="geometry" />
+        </mxCell>
+        <mxCell id="l1b4" value="&lt;font style=&quot;font-size:12px;&quot;&gt;&lt;b&gt;国家&lt;/b&gt;&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;arcSize=15;shadow=1;" vertex="1" parent="1">
+          <mxGeometry x="690" y="115" width="150" height="45" as="geometry" />
+        </mxCell>
+        <mxCell id="l1b5" value="&lt;font style=&quot;font-size:12px;&quot;&gt;&lt;b&gt;教育&lt;/b&gt;&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;arcSize=15;shadow=1;" vertex="1" parent="1">
+          <mxGeometry x="880" y="115" width="150" height="45" as="geometry" />
+        </mxCell>
+        <mxCell id="l1b6" value="&lt;font style=&quot;font-size:12px;&quot;&gt;&lt;b&gt;职业&lt;/b&gt;&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;arcSize=15;shadow=1;" vertex="1" parent="1">
+          <mxGeometry x="1070" y="115" width="150" height="45" as="geometry" />
+        </mxCell>
+        <!-- L2 人格特质 Layer Background -->
+        <mxCell id="l2bg" value="" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;arcSize=10;shadow=1;opacity=40;" vertex="1" parent="1">
+          <mxGeometry x="60" y="195" width="1280" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="l2label" value="&lt;font style=&quot;font-size:14px;&quot;&gt;&lt;b&gt;L2 人格特质&lt;/b&gt;&lt;/font&gt;" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontColor=#2d6e1a;" vertex="1" parent="1">
+          <mxGeometry x="75" y="200" width="120" height="30" as="geometry" />
+        </mxCell>
+        <!-- L2 boxes -->
+        <mxCell id="l2b1" value="&lt;font style=&quot;font-size:12px;&quot;&gt;&lt;b&gt;Big Five 大五人格&lt;/b&gt;&lt;br&gt;OCEAN&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;arcSize=15;shadow=1;" vertex="1" parent="1">
+          <mxGeometry x="215" y="235" width="260" height="45" as="geometry" />
+        </mxCell>
+        <mxCell id="l2b2" value="&lt;font style=&quot;font-size:12px;&quot;&gt;&lt;b&gt;Schwartz 价值观&lt;/b&gt;&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;arcSize=15;shadow=1;" vertex="1" parent="1">
+          <mxGeometry x="570" y="235" width="260" height="45" as="geometry" />
+        </mxCell>
+        <mxCell id="l2b3" value="&lt;font style=&quot;font-size:12px;&quot;&gt;&lt;b&gt;兴趣爱好&lt;/b&gt;&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;arcSize=15;shadow=1;" vertex="1" parent="1">
+          <mxGeometry x="925" y="235" width="260" height="45" as="geometry" />
+        </mxCell>
+        <!-- L3 语言风格 Layer Background -->
+        <mxCell id="l3bg" value="" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;arcSize=10;shadow=1;opacity=40;" vertex="1" parent="1">
+          <mxGeometry x="60" y="315" width="1280" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="l3label" value="&lt;font style=&quot;font-size:14px;&quot;&gt;&lt;b&gt;L3 语言风格&lt;/b&gt;&lt;/font&gt;" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontColor=#6e5c1a;" vertex="1" parent="1">
+          <mxGeometry x="75" y="320" width="120" height="30" as="geometry" />
+        </mxCell>
+        <!-- L3 boxes -->
+        <mxCell id="l3b1" value="&lt;font style=&quot;font-size:12px;&quot;&gt;&lt;b&gt;说话风格&lt;/b&gt;&lt;br&gt;活泼 / 沉稳&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;arcSize=15;shadow=1;" vertex="1" parent="1">
+          <mxGeometry x="215" y="355" width="260" height="45" as="geometry" />
+        </mxCell>
+        <mxCell id="l3b2" value="&lt;font style=&quot;font-size:12px;&quot;&gt;&lt;b&gt;口头禅&lt;/b&gt;&lt;br&gt;&amp;quot;嘿嘿&amp;quot; / &amp;quot;是呢&amp;quot;&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;arcSize=15;shadow=1;" vertex="1" parent="1">
+          <mxGeometry x="570" y="355" width="260" height="45" as="geometry" />
+        </mxCell>
+        <mxCell id="l3b3" value="&lt;font style=&quot;font-size:12px;&quot;&gt;&lt;b&gt;示例对话&lt;/b&gt;&lt;br&gt;JSON&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;arcSize=15;shadow=1;" vertex="1" parent="1">
+          <mxGeometry x="925" y="355" width="260" height="45" as="geometry" />
+        </mxCell>
+        <!-- Bottom note -->
+        <mxCell id="note" value="&lt;font style=&quot;font-size:13px;&quot; color=&quot;#333333&quot;&gt;&lt;b&gt;效果：&lt;/b&gt;每个分身都有独特的"人格"，对话自然不机械&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#999999;arcSize=12;shadow=1;strokeWidth=2;dashed=1;" vertex="1" parent="1">
+          <mxGeometry x="360" y="440" width="680" height="45" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

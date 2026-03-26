@@ -1,0 +1,77 @@
+/* ========================================
+   Airvana 设计系统 - 深灰色主题
+   ======================================== */
+
+:root {
+  /* -------- 圆角 -------- */
+  --radius-sm: 8px;
+  --radius-md: 12px;      /* 按钮、输入框 */
+  --radius-lg: 16px;      /* 卡片 */
+  --radius-xl: 20px;      /* 大型面板 */
+
+  /* -------- 背景色 -------- */
+  --bg-base: #1a1a1a;           /* 深灰页面背景 */
+  --bg-elevated: #222222;       /* 提升层背景 */
+  --bg-card: #2a2a2a;           /* 卡片背景 */
+  --bg-input: #333333;          /* 输入框背景 */
+  --bg-hover: #3a3a3a;          /* hover 状态 */
+  --bg-active: #444444;         /* active 状态 */
+
+  --border-subtle: #333333;
+  --border-default: #444444;
+  --border-strong: #555555;
+
+  /* -------- 文字颜色 -------- */
+  --text-primary: #ffffff;
+  --text-secondary: rgba(255, 255, 255, 0.7);
+  --text-tertiary: rgba(255, 255, 255, 0.5);
+  --text-disabled: rgba(255, 255, 255, 0.3);
+
+  /* -------- 强调色 -------- */
+  --accent-blue: #4a9eff;
+  --accent-blue-hover: #3a8eef;
+  --accent-blue-light: rgba(74, 158, 255, 0.15);
+
+  --accent-green: #52c41a;
+  --accent-green-hover: #42b40a;
+  --accent-green-light: rgba(82, 196, 26, 0.15);
+
+  --accent-orange: #fa8c16;
+  --accent-orange-hover: #ea7c06;
+  --accent-orange-light: rgba(250, 140, 22, 0.15);
+
+  --accent-red: #ff4d4f;
+  --accent-red-hover: #ef3d3f;
+  --accent-red-light: rgba(255, 77, 79, 0.15);
+
+  --accent-purple: #722ed1;
+  --accent-purple-hover: #621ec1;
+  --accent-purple-light: rgba(114, 46, 209, 0.15);
+
+  --accent-cyan: #13c2c2;
+  --accent-cyan-hover: #03b2b2;
+  --accent-cyan-light: rgba(19, 194, 194, 0.15);
+
+  /* -------- 分层阴影 -------- */
+  --shadow-panel: 0 1px 2px rgba(0, 0, 0, 0.3);
+  --shadow-card: 0 2px 8px rgba(0, 0, 0, 0.4);
+  --shadow-modal: 0 4px 16px rgba(0, 0, 0, 0.5);
+  --shadow-hover: 0 4px 12px rgba(0, 0, 0, 0.5);
+
+  /* -------- Focus Ring -------- */
+  --focus-ring: 0 0 0 2px var(--bg-base), 0 0 0 4px var(--accent-blue);
+
+  /* -------- 间距 -------- */
+  --space-xs: 4px;
+  --space-sm: 8px;
+  --space-md: 12px;
+  --space-lg: 16px;
+  --space-xl: 24px;
+  --space-2xl: 32px;
+  --space-3xl: 48px;
+
+  /* -------- 过渡 -------- */
+  --transition-fast: 0.15s ease;
+  --transition-normal: 0.2s ease;
+  --transition-slow: 0.3s ease;
+}

@@ -1,0 +1,88 @@
+<mxfile host="Electron" agent="Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) draw.io/29.3.0 Chrome/140.0.7339.249 Electron/38.7.2 Safari/537.36" version="29.3.0">
+  <diagram id="sdd-core-concept" name="SDD核心理念">
+    <mxGraphModel dx="1234" dy="883" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1400" pageHeight="600" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title" parent="1" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" value="&lt;font style=&quot;font-size:22px;&quot;&gt;&lt;b&gt;SDD 自动化开发 — 核心理念&lt;/b&gt;&lt;/font&gt;" vertex="1">
+          <mxGeometry height="40" width="560" x="420" y="15" as="geometry" />
+        </mxCell>
+        <mxCell id="left-header" parent="1" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" value="&lt;font style=&quot;font-size:16px;&quot; color=&quot;#b85450&quot;&gt;&lt;b&gt;传统开发&lt;/b&gt;&lt;/font&gt;" vertex="1">
+          <mxGeometry height="30" width="200" x="120" y="65" as="geometry" />
+        </mxCell>
+        <mxCell id="trad1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;shadow=1;arcSize=12;" value="&lt;font style=&quot;font-size:13px;&quot;&gt;&lt;b&gt;人写代码&lt;/b&gt;&lt;/font&gt;" vertex="1">
+          <mxGeometry height="50" width="160" x="140" y="105" as="geometry" />
+        </mxCell>
+        <mxCell id="trad2" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;shadow=1;arcSize=12;" value="&lt;font style=&quot;font-size:13px;&quot;&gt;&lt;b&gt;人测试&lt;/b&gt;&lt;/font&gt;" vertex="1">
+          <mxGeometry height="50" width="160" x="140" y="195" as="geometry" />
+        </mxCell>
+        <mxCell id="trad3" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;shadow=1;arcSize=12;" value="&lt;font style=&quot;font-size:13px;&quot;&gt;&lt;b&gt;人部署&lt;/b&gt;&lt;/font&gt;" vertex="1">
+          <mxGeometry height="50" width="160" x="140" y="285" as="geometry" />
+        </mxCell>
+        <mxCell id="ta1" edge="1" parent="1" source="trad1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;strokeColor=#b85450;strokeWidth=2;" target="trad2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ta2" edge="1" parent="1" source="trad2" style="edgeStyle=orthogonalEdgeStyle;rounded=1;strokeColor=#b85450;strokeWidth=2;" target="trad3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="trad-label" parent="1" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" value="&lt;font style=&quot;font-size:12px;&quot; color=&quot;#b85450&quot;&gt;&lt;i&gt;低效、易出错、成本高&lt;/i&gt;&lt;/font&gt;" vertex="1">
+          <mxGeometry height="30" width="200" x="120" y="355" as="geometry" />
+        </mxCell>
+        <mxCell id="vs" parent="1" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" value="&lt;font style=&quot;font-size:28px;&quot; color=&quot;#999999&quot;&gt;&lt;b&gt;VS&lt;/b&gt;&lt;/font&gt;" vertex="1">
+          <mxGeometry height="40" width="80" x="400" y="200" as="geometry" />
+        </mxCell>
+        <mxCell id="right-header" parent="1" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" value="&lt;font style=&quot;font-size:16px;&quot; color=&quot;#6c8ebf&quot;&gt;&lt;b&gt;SDD 开发&lt;/b&gt;&lt;/font&gt;" vertex="1">
+          <mxGeometry height="30" width="200" x="590" y="65" as="geometry" />
+        </mxCell>
+        <mxCell id="sdd1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;shadow=1;arcSize=12;" value="&lt;font style=&quot;font-size:13px;&quot;&gt;&lt;b&gt;人定义意图&lt;/b&gt;&lt;/font&gt;" vertex="1">
+          <mxGeometry height="45" width="170" x="600" y="105" as="geometry" />
+        </mxCell>
+        <mxCell id="sdd2" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;shadow=1;arcSize=12;" value="&lt;font style=&quot;font-size:13px;&quot;&gt;&lt;b&gt;AI 生成规格文档&lt;/b&gt;&lt;/font&gt;" vertex="1">
+          <mxGeometry height="45" width="170" x="600" y="175" as="geometry" />
+        </mxCell>
+        <mxCell id="sdd3" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;shadow=1;arcSize=12;" value="&lt;font style=&quot;font-size:13px;&quot;&gt;&lt;b&gt;人 Review 确认&lt;/b&gt;&lt;/font&gt;" vertex="1">
+          <mxGeometry height="45" width="170" x="600" y="245" as="geometry" />
+        </mxCell>
+        <mxCell id="sdd4-group" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;shadow=1;arcSize=12;verticalAlign=top;" value="&lt;font style=&quot;font-size:13px;&quot;&gt;&lt;b&gt;全自动执行&lt;/b&gt;&lt;/font&gt;" vertex="1">
+          <mxGeometry height="80" width="260" x="555" y="320" as="geometry" />
+        </mxCell>
+        <mxCell id="sdd4a" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;shadow=1;arcSize=10;" value="&lt;font style=&quot;font-size:10px;&quot;&gt;AI写测试&lt;/font&gt;" vertex="1">
+          <mxGeometry height="36" width="55" x="563" y="353" as="geometry" />
+        </mxCell>
+        <mxCell id="sdd4b" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;shadow=1;arcSize=10;" value="&lt;font style=&quot;font-size:10px;&quot;&gt;AI写代码&lt;/font&gt;" vertex="1">
+          <mxGeometry height="36" width="55" x="625" y="353" as="geometry" />
+        </mxCell>
+        <mxCell id="sdd4c" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;shadow=1;arcSize=10;" value="&lt;font style=&quot;font-size:10px;&quot;&gt;AI部署&lt;/font&gt;" vertex="1">
+          <mxGeometry height="36" width="55" x="687" y="353" as="geometry" />
+        </mxCell>
+        <mxCell id="sdd4d" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;shadow=1;arcSize=10;" value="&lt;font style=&quot;font-size:10px;&quot;&gt;AI巡检&lt;/font&gt;" vertex="1">
+          <mxGeometry height="36" width="55" x="749" y="353" as="geometry" />
+        </mxCell>
+        <mxCell id="sa1" edge="1" parent="1" source="sdd1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;strokeColor=#6c8ebf;strokeWidth=2;" target="sdd2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="sa2" edge="1" parent="1" source="sdd2" style="edgeStyle=orthogonalEdgeStyle;rounded=1;strokeColor=#6c8ebf;strokeWidth=2;" target="sdd3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="sa3" edge="1" parent="1" source="sdd3" style="edgeStyle=orthogonalEdgeStyle;rounded=1;strokeColor=#6c8ebf;strokeWidth=2;" target="sdd4-group">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="benefit1" parent="1" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;" value="&lt;font style=&quot;font-size: 18px;&quot; color=&quot;#6c8ebf&quot;&gt;👤 人只负责&lt;b style=&quot;&quot;&gt;意图&lt;/b&gt;和&lt;b style=&quot;&quot;&gt;审查&lt;/b&gt;&lt;/font&gt;" vertex="1">
+          <mxGeometry height="25" width="200" x="850" y="117.5" as="geometry" />
+        </mxCell>
+        <mxCell id="benefit2" parent="1" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;" value="&lt;font style=&quot;font-size: 18px;&quot; color=&quot;#6c8ebf&quot;&gt;🤖 AI负责&lt;b style=&quot;&quot;&gt;所有执行&lt;/b&gt;&lt;/font&gt;" vertex="1">
+          <mxGeometry height="25" width="200" x="850" y="160" as="geometry" />
+        </mxCell>
+        <mxCell id="benefit3" parent="1" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;" value="&lt;font style=&quot;font-size: 18px;&quot; color=&quot;#6c8ebf&quot;&gt;📄 文档驱动&lt;b style=&quot;&quot;&gt;一切&lt;/b&gt;&lt;/font&gt;" vertex="1">
+          <mxGeometry height="25" width="200" x="850" y="207.5" as="geometry" />
+        </mxCell>
+        <mxCell id="formula-box" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;shadow=1;arcSize=15;strokeWidth=2;" value="&lt;font style=&quot;font-size:16px;&quot;&gt;&lt;b&gt;文档 = 源码&amp;nbsp; &amp;nbsp;｜&amp;nbsp; &amp;nbsp;代码 = 编译产物&amp;nbsp; &amp;nbsp;｜&amp;nbsp; &amp;nbsp;AI = 编译器&lt;/b&gt;&lt;/font&gt;" vertex="1">
+          <mxGeometry height="55" width="780" x="295" y="440" as="geometry" />
+        </mxCell>
+        <mxCell id="fa1" edge="1" parent="1" source="sdd4-group" style="edgeStyle=orthogonalEdgeStyle;rounded=1;strokeColor=#d6b656;strokeWidth=2;dashed=1;" target="formula-box">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

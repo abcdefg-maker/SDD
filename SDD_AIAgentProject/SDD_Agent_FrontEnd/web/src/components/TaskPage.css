@@ -1,0 +1,289 @@
+.task-page {
+  padding: 24px;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+.task-page-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 20px;
+  flex-shrink: 0;
+}
+
+.task-page-header h2 {
+  margin: 0;
+  color: rgba(255, 255, 255, 0.9);
+  font-size: 20px;
+}
+
+.task-page-body {
+  flex: 1;
+  overflow: auto;
+}
+
+/* ===== 看板视图 ===== */
+
+.kanban-board {
+  display: flex;
+  gap: 16px;
+  height: 100%;
+  min-height: 0;
+}
+
+.kanban-column {
+  flex: 1;
+  min-width: 220px;
+  display: flex;
+  flex-direction: column;
+  background: rgba(255, 255, 255, 0.03);
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.kanban-column-header {
+  padding: 12px 16px;
+  font-weight: 600;
+  font-size: 13px;
+  color: rgba(255, 255, 255, 0.85);
+  border-bottom: 2px solid;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-shrink: 0;
+}
+
+.kanban-column-header .count {
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 10px;
+  padding: 1px 8px;
+  font-size: 12px;
+  color: rgba(255, 255, 255, 0.6);
+}
+
+.kanban-column.checking .kanban-column-header { border-color: #fa8c16; }
+.kanban-column.pending .kanban-column-header { border-color: #1890ff; }
+.kanban-column.running .kanban-column-header { border-color: #13c2c2; }
+.kanban-column.success .kanban-column-header { border-color: #52c41a; }
+.kanban-column.failed .kanban-column-header { border-color: #f5222d; }
+
+.kanban-column-body {
+  flex: 1;
+  overflow-y: auto;
+  padding: 8px;
+}
+
+.kanban-card {
+  background: rgba(255, 255, 255, 0.06);
+  border-radius: 6px;
+  padding: 12px;
+  margin-bottom: 8px;
+  cursor: pointer;
+  transition: background 0.2s, transform 0.15s;
+  border: 1px solid rgba(255, 255, 255, 0.06);
+}
+
+.kanban-card:hover {
+  background: rgba(255, 255, 255, 0.1);
+  transform: translateY(-1px);
+}
+
+.kanban-card-title {
+  font-size: 13px;
+  color: rgba(255, 255, 255, 0.85);
+  margin-bottom: 8px;
+  line-height: 1.4;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+}
+
+.kanban-card-meta {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+
+.kanban-card-time {
+  font-size: 11px;
+  color: rgba(255, 255, 255, 0.35);
+}
+
+/* ===== 流程图视图 ===== */
+
+.flow-chart-container {
+  height: 100%;
+  min-height: 500px;
+  background: rgba(255, 255, 255, 0.02);
+  border-radius: 8px;
+}
+
+.flow-chart-container .react-flow__node {
+  font-size: 13px;
+}
+
+/* ===== 详情弹窗深色主题 ===== */
+
+.task-detail-modal.ant-modal .ant-modal-content,
+.task-detail-modal .ant-modal-content,
+.task-detail-modal .ant-modal-container {
+  background: #1e1e1e !important;
+  border: none !important;
+  border-radius: 8px !important;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.6) !important;
+  padding: 0 !important;
+  overflow: hidden !important;
+}
+
+.task-detail-modal .ant-modal-header {
+  background: #1e1e1e !important;
+  border-bottom: 1px solid #333 !important;
+  padding: 16px 24px !important;
+  margin: 0 !important;
+}
+
+.task-detail-modal .ant-modal-title {
+  color: #fff !important;
+}
+
+.task-detail-modal .ant-modal-close {
+  color: #999 !important;
+}
+
+.task-detail-modal .ant-modal-close:hover {
+  color: #fff !important;
+  background: transparent !important;
+}
+
+.task-detail-modal .ant-modal-body {
+  background: #1e1e1e !important;
+  padding: 16px 24px !important;
+  border: none !important;
+}
+
+.task-detail-modal .ant-modal-footer {
+  background: #1e1e1e !important;
+  border-top: 1px solid #333 !important;
+  padding: 16px 24px !important;
+  margin: 0 !important;
+}
+
+.task-detail-modal .ant-tabs-tab {
+  color: rgba(255, 255, 255, 0.55) !important;
+}
+
+.task-detail-modal .ant-tabs-tab-active .ant-tabs-tab-btn {
+  color: #1890ff !important;
+}
+
+.task-detail-modal .ant-tabs-ink-bar {
+  background: #1890ff;
+}
+
+.task-detail-modal .ant-modal-footer .ant-btn-default {
+  background: #2a2a2a !important;
+  border-color: #444 !important;
+  color: #ccc !important;
+}
+
+.task-detail-modal .ant-modal-footer .ant-btn-default:hover {
+  background: #333 !important;
+  border-color: #555 !important;
+  color: #fff !important;
+}
+
+.task-detail-meta {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin-bottom: 16px;
+}
+
+.task-detail-content {
+  background: rgba(0, 0, 0, 0.2);
+  border-radius: 6px;
+  padding: 16px;
+  max-height: 60vh;
+  overflow-y: auto;
+}
+
+.task-detail-content h1,
+.task-detail-content h2,
+.task-detail-content h3 {
+  color: rgba(255, 255, 255, 0.9);
+}
+
+.task-detail-content p,
+.task-detail-content li {
+  color: rgba(255, 255, 255, 0.75);
+}
+
+.task-detail-content table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 12px 0;
+}
+
+.task-detail-content th,
+.task-detail-content td {
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  padding: 6px 12px;
+  text-align: left;
+  color: rgba(255, 255, 255, 0.75);
+}
+
+.task-detail-content th {
+  background: rgba(255, 255, 255, 0.05);
+  color: rgba(255, 255, 255, 0.85);
+}
+
+.task-detail-content code {
+  background: rgba(255, 255, 255, 0.08);
+  padding: 2px 6px;
+  border-radius: 3px;
+  font-size: 12px;
+}
+
+.task-detail-content pre {
+  background: rgba(0, 0, 0, 0.3);
+  border-radius: 4px;
+  padding: 12px;
+  overflow-x: auto;
+}
+
+.task-detail-content pre code {
+  background: transparent;
+  padding: 0;
+}
+
+.task-editor-container {
+  display: flex;
+  gap: 16px;
+  height: 60vh;
+}
+
+.task-editor-textarea {
+  flex: 1;
+  background: rgba(0, 0, 0, 0.3) !important;
+  color: rgba(255, 255, 255, 0.85) !important;
+  border: 1px solid rgba(255, 255, 255, 0.1) !important;
+  border-radius: 6px;
+  padding: 12px;
+  font-family: 'SF Mono', 'Fira Code', monospace;
+  font-size: 13px;
+  resize: none;
+}
+
+.task-editor-preview {
+  flex: 1;
+  background: rgba(0, 0, 0, 0.2);
+  border-radius: 6px;
+  padding: 16px;
+  overflow-y: auto;
+}

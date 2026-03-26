@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta http-equiv="Content-type" content="text/html; charset=utf-8">
+    <title>龙猫吃鱼 - 玩一把</title>
+    <meta name="keywords" content="龙猫,龙猫吃鱼,h5小游戏,微信小游戏" />
+    <meta name="description" content="爱吃鱼的龙猫怎么才能吃掉小鱼呢？重重关卡等你解密，快来玩一把！" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black" />
+    <meta name="apple-mobile-web-app-title" content="Phaser App">
+    <meta name="viewport" content="initial-scale=1 maximum-scale=1 user-scalable=0 minimal-ui" />
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+        }
+    </style>
+    <!-- 广告组件样式 -->
+    <link rel="stylesheet" href="components/ad-banner.css">
+
+    <script src="libs/jquery.min.js"></script>
+    <!-- playB.js removed - not needed for local run -->
+    <script type="text/javascript" src="./js/game.js"></script>
+    <script type="text/javascript" src="./js/developer.js"></script>
+
+    <script src="js/phaser.min.js" type="text/javascript"></script>
+    <script src="js/util.js" type="text/javascript"></script>
+
+    <script src="js/boot.js" type="text/javascript"></script>
+    <script src="js/load.js" type="text/javascript"></script>
+    <script src="js/app.js" type="text/javascript"></script>
+
+    <script src="js/editor.js" type="text/javascript"></script>
+    <script src="js/tummy.js" type="text/javascript"></script>
+    <script src="js/cat.js" type="text/javascript"></script>
+    <script src="js/field_objects.js" type="text/javascript"></script>
+    <script src="js/screens_windows_buttons.js?v=20260129e" type="text/javascript"></script>
+    <script src="js/core.js" type="text/javascript"></script>
+
+    <script src="js/api.js" type="text/javascript"></script>
+    <script src="libs/jweixin-1.2.0.js"></script>
+    <script>
+        var a = window.location.href;
+        var n1 = a.lastIndexOf('/') + 1;
+        var n2 = a.lastIndexOf('_d.html');
+        var GAME_URL = a.substring(n1, n2);
+        var GAME_NAME = GAME_NAME || '龙猫吃鱼';
+        var GAME_ICON = GAME_URL + 'icon.jpg';
+        //var SHARE_TITLE = document.title;
+        var SHARE_TITLE_APP = GAME_NAME + "「玩一把」";
+        var SHARE_DESC = document.title;
+        var SHARE_LINK = window.location.href;
+
+        function SHARE_DESCC() {
+            var SHARE_TITLE = document.title;
+        };
+        $(function() {
+            try {
+                var query = new Object();
+                query.url = window.location.href;
+                $.get('/api', {
+                    "url": window.location.href
+                }, function(data) {
+                    if (typeof wx !== 'undefined') {
+                        wx.config({
+                            debug: false,
+                            appId: data.appId,
+                            timestamp: data.timestamp,
+                            nonceStr: data.nonceStr,
+                            signature: data.signature,
+                            jsApiList: [
+                                'checkJsApi',
+                                'onMenuShareTimeline',
+                                'onMenuShareAppMessage',
+                                'onMenuShareQQ',
+                                'onMenuShareWeibo',
+                                'onMenuShareQZone',
+                            ]
+                        });
+                    }
+                }, 'json').fail(function() {
+                    console.log('[longcat] WeChat API not available');
+                });
+            } catch(e) {
+                console.log('[longcat] WeChat init error:', e);
+            }
+        });
+        if (typeof wx !== 'undefined') {
+            wx.ready(function() {
+                wx.onMenuShareTimeline({
+                    title: SHARE_TITLE,
+                    link: SHARE_LINK,
+                    imgUrl: GAME_ICON,
+                    success: function() {},
+                    cancel: function() {}
+                });
+                wx.onMenuShareAppMessage({
+                    title: SHARE_TITLE_APP,
+                    desc: SHARE_DESC,
+                    link: SHARE_LINK,
+                    imgUrl: GAME_ICON,
+                    type: '',
+                    dataUrl: '',
+                    success: function() {},
+                    cancel: function() {}
+                });
+            });
+        }
+    </script>
+    <!-- Google Analytics 已移除，本地运行不需要 -->
+</head>
+
+<body>
+    <div style="display:none;"><img src="images/icon.jpg" /></div>
+    <div id="game"></div>
+
+    <!-- 广告容器 -->
+    <div id="ad-banner-container"></div>
+
+    <!-- 广告组件脚本 -->
+    <script src="components/ad-banner.js"></script>
+    <script>
+        // 等待页面加载完成后初始化广告
+        window.addEventListener('load', function() {
+            var adBanner = new AdBanner({
+                configUrl: 'config/ad-config.json',
+                container: '#ad-banner-container',
+                width: 720,
+                height: 120
+            });
+        });
+    </script>
+</body>
+
+</html>

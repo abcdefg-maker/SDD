@@ -1,0 +1,27 @@
+{
+  "_comment": "所有文案按场景分组 — 直接编辑 JSON 即可修改，支持 i18n 扩展",
+  "title": {
+    "main": "游戏名称",
+    "subtitle": "副标题"
+  },
+  "menu": {
+    "start": "开始游戏",
+    "continue": "继续",
+    "settings": "设置",
+    "quit": "退出"
+  },
+  "gameplay": {
+    "score": "分数",
+    "time": "时间",
+    "level": "关卡",
+    "pause": "暂停",
+    "combo": "连击"
+  },
+  "result": {
+    "win": "恭喜过关！",
+    "lose": "游戏结束",
+    "retry": "再试一次",
+    "next_level": "下一关",
+    "back_to_menu": "返回菜单"
+  }
+}

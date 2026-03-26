@@ -1,0 +1,181 @@
+/* ========================================
+   小游戏页面样式
+   ======================================== */
+
+.games-page {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  overflow: auto;
+  background: var(--bg-base);
+  padding: var(--space-lg);
+}
+
+.games-page-inner {
+  flex: 1;
+  background: var(--bg-elevated);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-card);
+  overflow: hidden;
+}
+
+/* ========================================
+   游戏内容区
+   ======================================== */
+.games-content {
+  padding: var(--space-3xl) var(--space-2xl);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  overflow: auto;
+}
+
+/* ========================================
+   游戏卡片网格
+   ======================================== */
+.games-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: var(--space-2xl);
+  max-width: 1200px;
+  width: 100%;
+}
+
+/* ========================================
+   游戏卡片 - 突出标题为重点
+   ======================================== */
+.game-card {
+  height: 220px;
+  border-radius: var(--radius-lg);
+  padding: var(--space-2xl);
+  cursor: pointer;
+  transition: all var(--transition-normal);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  box-shadow: var(--shadow-card);
+  position: relative;
+  overflow: hidden;
+}
+
+.game-card::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: linear-gradient(180deg, transparent 0%, rgba(0,0,0,0.2) 100%);
+  opacity: 0;
+  transition: opacity var(--transition-normal);
+}
+
+.game-card:hover {
+  transform: translateY(-6px) scale(1.02);
+  box-shadow: var(--shadow-hover);
+}
+
+.game-card:hover::before {
+  opacity: 1;
+}
+
+.game-card:active {
+  transform: translateY(-2px) scale(1.01);
+}
+
+.game-card:focus-visible {
+  box-shadow: var(--focus-ring);
+  outline: none;
+}
+
+/* -------- 敬请期待卡片 -------- */
+.game-card.coming-soon {
+  background: var(--bg-card);
+  border: 2px dashed var(--border-default);
+  cursor: default;
+}
+
+.game-card.coming-soon:hover {
+  transform: none;
+  box-shadow: var(--shadow-card);
+}
+
+.game-card.coming-soon:hover::before {
+  opacity: 0;
+}
+
+/* ========================================
+   卡片内容
+   ======================================== */
+.game-icon {
+  font-size: 48px;
+  color: #fff;
+  margin-bottom: var(--space-lg);
+  position: relative;
+  z-index: 1;
+  filter: drop-shadow(0 2px 4px rgba(0,0,0,0.2));
+}
+
+.game-card.coming-soon .game-icon {
+  color: var(--text-disabled);
+  filter: none;
+}
+
+/* 标题 - 突出重点 */
+.game-title {
+  font-size: 20px;
+  font-weight: 700;
+  color: #fff;
+  margin-bottom: var(--space-sm);
+  text-align: center;
+  position: relative;
+  z-index: 1;
+  text-shadow: 0 1px 2px rgba(0,0,0,0.2);
+}
+
+.game-card.coming-soon .game-title {
+  color: var(--text-tertiary);
+  text-shadow: none;
+}
+
+.game-desc {
+  font-size: 13px;
+  color: rgba(255, 255, 255, 0.85);
+  text-align: center;
+  line-height: 1.5;
+  position: relative;
+  z-index: 1;
+}
+
+.game-card.coming-soon .game-desc {
+  color: var(--text-disabled);
+}
+
+/* ========================================
+   响应式
+   ======================================== */
+@media (max-width: 768px) {
+  .games-content {
+    padding: var(--space-xl) var(--space-lg);
+  }
+
+  .games-grid {
+    grid-template-columns: 1fr;
+    gap: var(--space-lg);
+  }
+
+  .game-card {
+    height: 180px;
+    padding: var(--space-xl);
+  }
+
+  .game-icon {
+    font-size: 40px;
+  }
+
+  .game-title {
+    font-size: 18px;
+  }
+}

@@ -1,0 +1,287 @@
+/**
+ * ============================================================================
+ * 文件：SurvivorGame.css
+ * 作用：外层 UI 样式（不是游戏内的样式，游戏内由 Phaser 控制）
+ * ============================================================================
+ *
+ * 【CSS 基础】
+ * CSS (Cascading Style Sheets) 用于控制 HTML 元素的外观。
+ *
+ * 【语法格式】
+ * .类名 {
+ *   属性: 值;
+ *   属性: 值;
+ * }
+ *
+ * 【选择器类型】
+ * .class-name   → 类选择器，匹配 class="class-name" 的元素
+ * #id-name      → ID 选择器，匹配 id="id-name" 的元素
+ * element       → 元素选择器，匹配所有该类型元素
+ * .parent .child → 后代选择器，匹配 .parent 内的 .child
+ *
+ * 【类比】
+ * CSS 类似于给 HTML 元素穿衣服：
+ * - HTML 是身体结构
+ * - CSS 是衣服和装饰
+ */
+
+
+/* ============================================================================
+ * .survivor-container - 最外层容器
+ * ============================================================================
+ * 对应 JSX: <div className="survivor-container">
+ */
+.survivor-container {
+  /*
+   * display: flex
+   * 启用 Flexbox 布局（弹性盒模型）
+   * 让子元素可以灵活排列
+   *
+   * 【类比】
+   * 把容器变成一个有弹性的盒子，里面的东西可以自动排列
+   */
+  display: flex;
+
+  /*
+   * flex-direction: column
+   * 子元素垂直排列（从上到下）
+   *
+   * 可选值：
+   * - row: 水平排列（默认）
+   * - column: 垂直排列
+   * - row-reverse: 水平反向
+   * - column-reverse: 垂直反向
+   */
+  flex-direction: column;
+
+  /*
+   * align-items: center
+   * 子元素在交叉轴（水平方向）居中
+   *
+   * 因为 flex-direction 是 column（垂直），
+   * 所以 align-items 控制的是水平方向
+   */
+  align-items: center;
+
+  /*
+   * justify-content: center
+   * 子元素在主轴（垂直方向）居中
+   */
+  justify-content: center;
+
+  /*
+   * min-height: 100vh
+   * 最小高度为视口高度的 100%
+   *
+   * vh = viewport height（视口高度）
+   * 100vh = 浏览器窗口的完整高度
+   */
+  min-height: 100vh;
+
+  /*
+   * background-color: #1a1a2e
+   * 背景色（深蓝紫色）
+   *
+   * 颜色格式：
+   * - #RGB 或 #RRGGBB（十六进制）
+   * - rgb(255, 0, 0)（红绿蓝 0-255）
+   * - rgba(255, 0, 0, 0.5)（带透明度）
+   */
+  background-color: #1a1a2e;
+
+  /*
+   * padding: 20px
+   * 内边距：元素内容和边框之间的距离
+   *
+   * padding: 20px;           → 四边都是 20px
+   * padding: 10px 20px;      → 上下 10px，左右 20px
+   * padding: 10px 20px 30px; → 上 10px，左右 20px，下 30px
+   */
+  padding: 20px;
+}
+
+
+/* ============================================================================
+ * .survivor-header - 头部区域（返回按钮 + 标题）
+ * ============================================================================
+ */
+.survivor-header {
+  /*
+   * margin-bottom: 20px
+   * 下外边距：元素和下方元素之间的距离
+   *
+   * margin vs padding:
+   * - margin: 元素外部的距离
+   * - padding: 元素内部的距离
+   */
+  margin-bottom: 20px;
+
+  /* 水平方向 flex 布局 */
+  display: flex;
+
+  /* 子元素垂直居中 */
+  align-items: center;
+
+  /*
+   * gap: 20px
+   * 子元素之间的间距
+   * 比用 margin 更方便，不用考虑第一个/最后一个元素
+   */
+  gap: 20px;
+}
+
+
+/* ============================================================================
+ * .survivor-back-btn - 返回按钮
+ * ============================================================================
+ */
+.survivor-back-btn {
+  /*
+   * padding: 10px 20px
+   * 上下 10px，左右 20px
+   * 让按钮有合适的点击区域
+   */
+  padding: 10px 20px;
+
+  /* 字体大小 */
+  font-size: 16px;
+
+  /* 按钮背景色（灰紫色） */
+  background-color: #4a4a6a;
+
+  /* 文字颜色（白色） */
+  color: #fff;
+
+  /*
+   * border: none
+   * 移除默认的按钮边框
+   */
+  border: none;
+
+  /*
+   * border-radius: 8px
+   * 圆角半径
+   * 让按钮的角变圆润
+   */
+  border-radius: 8px;
+
+  /*
+   * cursor: pointer
+   * 鼠标悬停时显示手型光标
+   * 提示用户这是可点击的
+   */
+  cursor: pointer;
+
+  /*
+   * transition: background-color 0.2s
+   * 过渡动画：背景色变化时，用 0.2 秒平滑过渡
+   *
+   * 语法：transition: 属性 时长 [缓动函数];
+   */
+  transition: background-color 0.2s;
+}
+
+
+/* ============================================================================
+ * .survivor-back-btn:hover - 按钮悬停状态
+ * ============================================================================
+ *
+ * :hover 是伪类选择器
+ * 当鼠标悬停在元素上时生效
+ *
+ * 常用伪类：
+ * - :hover  鼠标悬停
+ * - :active 鼠标按下
+ * - :focus  获得焦点（如输入框被选中）
+ */
+.survivor-back-btn:hover {
+  /* 悬停时背景变亮 */
+  background-color: #5a5a7a;
+}
+
+
+/* ============================================================================
+ * .survivor-title - 游戏标题
+ * ============================================================================
+ */
+.survivor-title {
+  /* 文字颜色（白色） */
+  color: #fff;
+
+  /*
+   * margin: 0
+   * 移除 h1 标签的默认外边距
+   * 浏览器给 h1 等标签设置了默认样式，需要重置
+   */
+  margin: 0;
+
+  /* 字体大小 */
+  font-size: 24px;
+}
+
+
+/* ============================================================================
+ * .survivor-game-wrapper - 游戏容器包装
+ * ============================================================================
+ * 包裹 Phaser 游戏的 div，用于添加视觉效果
+ */
+.survivor-game-wrapper {
+  /*
+   * border-radius: 12px
+   * 让游戏画布的角变圆润
+   */
+  border-radius: 12px;
+
+  /*
+   * overflow: hidden
+   * 隐藏超出边界的内容
+   * 配合 border-radius 使用，让内部的 Canvas 也有圆角效果
+   */
+  overflow: hidden;
+
+  /*
+   * box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5)
+   * 盒子阴影，增加立体感
+   *
+   * 语法：box-shadow: 水平偏移 垂直偏移 模糊半径 颜色;
+   * 0 10px 30px = 水平不偏移，向下偏移 10px，模糊 30px
+   * rgba(0,0,0,0.5) = 半透明黑色
+   */
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+}
+
+
+/* ============================================================================
+ * .survivor-instructions - 底部说明文字
+ * ============================================================================
+ */
+.survivor-instructions {
+  /* 上外边距 */
+  margin-top: 20px;
+
+  /* 文字颜色（灰色，不那么醒目） */
+  color: #888;
+
+  /* 字体大小 */
+  font-size: 14px;
+
+  /* 文字居中 */
+  text-align: center;
+}
+
+
+/* ============================================================================
+ * .survivor-instructions p - 说明文字中的段落
+ * ============================================================================
+ *
+ * 这是后代选择器：
+ * .survivor-instructions p = .survivor-instructions 里面的所有 <p> 元素
+ */
+.survivor-instructions p {
+  /*
+   * margin: 5px 0
+   * 上下 5px，左右 0
+   * 减小段落之间的默认间距
+   */
+  margin: 5px 0;
+}

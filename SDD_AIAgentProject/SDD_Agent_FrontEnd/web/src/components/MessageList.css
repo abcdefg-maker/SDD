@@ -1,0 +1,129 @@
+.message-list {
+  flex: 1;
+  overflow-y: auto;
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  background: var(--bg-base);
+}
+
+.message-item {
+  display: flex;
+  gap: 12px;
+  max-width: 80%;
+}
+
+.message-item.user {
+  flex-direction: row-reverse;
+  align-self: flex-end;
+}
+
+.message-item.assistant {
+  align-self: flex-start;
+}
+
+.message-avatar {
+  flex-shrink: 0;
+}
+
+.message-content {
+  display: flex;
+  flex-direction: column;
+}
+
+.message-bubble {
+  padding: 12px 16px;
+  border-radius: 12px;
+  line-height: 1.6;
+  word-break: break-word;
+}
+
+.message-item.user .message-bubble {
+  white-space: pre-wrap;
+  background-color: var(--accent-blue);
+  color: white;
+  border-bottom-right-radius: 4px;
+}
+
+.message-item.assistant .message-bubble {
+  background-color: var(--bg-card);
+  color: var(--text-primary);
+  border-bottom-left-radius: 4px;
+  border: 1px solid var(--border-subtle);
+}
+
+/* Markdown 样式 */
+.message-bubble p {
+  margin: 0 0 8px 0;
+}
+
+.message-bubble p:last-child {
+  margin-bottom: 0;
+}
+
+.message-bubble ul,
+.message-bubble ol {
+  margin: 8px 0;
+  padding-left: 20px;
+}
+
+.message-bubble li {
+  margin: 4px 0;
+}
+
+.message-bubble strong {
+  font-weight: 600;
+}
+
+.message-bubble code {
+  background-color: rgba(255, 255, 255, 0.1);
+  padding: 2px 6px;
+  border-radius: 4px;
+  font-family: 'Monaco', 'Menlo', monospace;
+  font-size: 0.9em;
+}
+
+.message-item.assistant .message-bubble code {
+  background-color: var(--bg-elevated);
+}
+
+.message-bubble pre {
+  background-color: var(--bg-base);
+  padding: 12px;
+  border-radius: 8px;
+  overflow-x: auto;
+  margin: 8px 0;
+  border: 1px solid var(--border-subtle);
+}
+
+.message-bubble pre code {
+  background: none;
+  padding: 0;
+}
+
+.message-bubble h1,
+.message-bubble h2,
+.message-bubble h3 {
+  margin: 12px 0 8px 0;
+  font-weight: 600;
+}
+
+.message-bubble h1 {
+  font-size: 1.3em;
+}
+
+.message-bubble h2 {
+  font-size: 1.2em;
+}
+
+.message-bubble h3 {
+  font-size: 1.1em;
+}
+
+.message-bubble blockquote {
+  border-left: 3px solid var(--border-strong);
+  margin: 8px 0;
+  padding-left: 12px;
+  color: var(--text-secondary);
+}

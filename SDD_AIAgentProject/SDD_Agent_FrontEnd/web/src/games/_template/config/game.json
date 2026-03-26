@@ -1,0 +1,15 @@
+{
+  "canvas": {
+    "width": 320,
+    "height": 480,
+    "background_color": "#000000"
+  },
+  "physics": {
+    "gravity": 0,
+    "debug": false
+  },
+  "render": {
+    "antialias": true,
+    "pixel_art": false
+  }
+}

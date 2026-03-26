@@ -1,0 +1,16 @@
+.chat-input {
+  display: flex;
+  gap: 12px;
+  padding: 16px;
+  border-top: 1px solid var(--border-subtle);
+  background: var(--bg-elevated);
+}
+
+.chat-input-textarea {
+  flex: 1;
+  resize: none !important;
+}
+
+.chat-input-button {
+  align-self: flex-end;
+}

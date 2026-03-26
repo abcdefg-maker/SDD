@@ -1,0 +1,78 @@
+<mxfile host="Electron" agent="Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) draw.io/29.3.0 Chrome/140.0.7339.249 Electron/38.7.2 Safari/537.36" version="29.3.0">
+  <diagram id="ad-conversion-funnel" name="广告转化漏斗">
+    <mxGraphModel dx="1234" dy="883" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1400" pageHeight="550" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <!-- Title -->
+        <mxCell id="title" value="&lt;font style=&quot;font-size:20px;&quot;&gt;&lt;b&gt;广告转化漏斗 — 分身推荐 vs 传统广告&lt;/b&gt;&lt;/font&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="350" y="15" width="700" height="40" as="geometry" />
+        </mxCell>
+        <!-- Left Funnel Title -->
+        <mxCell id="leftTitle" value="&lt;font style=&quot;font-size:15px;&quot; color=&quot;#b85450&quot;&gt;&lt;b&gt;传统广告漏斗&lt;/b&gt;&lt;/font&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="110" y="60" width="440" height="30" as="geometry" />
+        </mxCell>
+        <!-- Left Funnel Bars (red tones, decreasing width, centered at x=330) -->
+        <!-- Bar 1: 游戏启动 100% width=440 => x=110 -->
+        <mxCell id="lb1" value="&lt;font style=&quot;font-size:12px;&quot;&gt;&lt;b&gt;游戏启动 100%&lt;/b&gt;&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;arcSize=10;shadow=1;" vertex="1" parent="1">
+          <mxGeometry x="110" y="95" width="440" height="45" as="geometry" />
+        </mxCell>
+        <!-- Bar 2: 到达触发点 60% width=264 => x=198 -->
+        <mxCell id="lb2" value="&lt;font style=&quot;font-size:12px;&quot;&gt;&lt;b&gt;到达触发点 60%&lt;/b&gt;&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;arcSize=10;shadow=1;" vertex="1" parent="1">
+          <mxGeometry x="198" y="155" width="264" height="45" as="geometry" />
+        </mxCell>
+        <!-- Bar 3: 广告展示 55% width=242 => x=209 -->
+        <mxCell id="lb3" value="&lt;font style=&quot;font-size:12px;&quot;&gt;&lt;b&gt;广告展示 55%&lt;/b&gt;&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;arcSize=10;shadow=1;" vertex="1" parent="1">
+          <mxGeometry x="209" y="215" width="242" height="45" as="geometry" />
+        </mxCell>
+        <!-- Bar 4: 点击/响应 18% width=80 => x=290 -->
+        <mxCell id="lb4" value="&lt;font style=&quot;font-size:11px;&quot;&gt;&lt;b&gt;点击/响应 18%&lt;/b&gt;&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e6b8b7;strokeColor=#b85450;arcSize=12;shadow=1;" vertex="1" parent="1">
+          <mxGeometry x="255" y="275" width="150" height="45" as="geometry" />
+        </mxCell>
+        <!-- Bar 5: 引导安装 10% width=80 => x=290 -->
+        <mxCell id="lb5" value="&lt;font style=&quot;font-size:11px;&quot;&gt;&lt;b&gt;引导安装 10%&lt;/b&gt;&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d9a9a7;strokeColor=#b85450;arcSize=12;shadow=1;" vertex="1" parent="1">
+          <mxGeometry x="275" y="335" width="110" height="45" as="geometry" />
+        </mxCell>
+        <!-- Right Funnel Title -->
+        <mxCell id="rightTitle" value="&lt;font style=&quot;font-size:15px;&quot; color=&quot;#2d6e1a&quot;&gt;&lt;b&gt;分身推荐漏斗&lt;/b&gt;&lt;/font&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="750" y="60" width="440" height="30" as="geometry" />
+        </mxCell>
+        <!-- Right Funnel Bars (green tones, decreasing width, centered at x=970) -->
+        <!-- Bar 1: 游戏启动 100% width=440 => x=750 -->
+        <mxCell id="rb1" value="&lt;font style=&quot;font-size:12px;&quot;&gt;&lt;b&gt;游戏启动 100%&lt;/b&gt;&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;arcSize=10;shadow=1;" vertex="1" parent="1">
+          <mxGeometry x="750" y="95" width="440" height="45" as="geometry" />
+        </mxCell>
+        <!-- Bar 2: 到达触发点 80% width=352 => x=794 -->
+        <mxCell id="rb2" value="&lt;font style=&quot;font-size:12px;&quot;&gt;&lt;b&gt;到达触发点 80%&lt;/b&gt;  &lt;font color=&quot;#2d6e1a&quot;&gt;← 分身主动触发&lt;/font&gt;&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;arcSize=10;shadow=1;" vertex="1" parent="1">
+          <mxGeometry x="794" y="155" width="352" height="45" as="geometry" />
+        </mxCell>
+        <!-- Bar 3: 广告展示 75% width=330 => x=805 -->
+        <mxCell id="rb3" value="&lt;font style=&quot;font-size:12px;&quot;&gt;&lt;b&gt;广告展示 75%&lt;/b&gt;&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;arcSize=10;shadow=1;" vertex="1" parent="1">
+          <mxGeometry x="805" y="215" width="330" height="45" as="geometry" />
+        </mxCell>
+        <!-- Bar 4: 点击/响应 45% width=198 => x=871 -->
+        <mxCell id="rb4" value="&lt;font style=&quot;font-size:11px;&quot;&gt;&lt;b&gt;点击/响应 45%&lt;/b&gt;  &lt;font color=&quot;#2d6e1a&quot;&gt;← 对话式推荐&lt;/font&gt;&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#c6e0b4;strokeColor=#82b366;arcSize=12;shadow=1;" vertex="1" parent="1">
+          <mxGeometry x="841" y="275" width="258" height="45" as="geometry" />
+        </mxCell>
+        <!-- Bar 5: 引导安装 28% width=124 => x=908 -->
+        <mxCell id="rb5" value="&lt;font style=&quot;font-size:11px;&quot;&gt;&lt;b&gt;引导安装 28%&lt;/b&gt;  &lt;font color=&quot;#2d6e1a&quot;&gt;← 个性化匹配&lt;/font&gt;&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#a9d18e;strokeColor=#82b366;arcSize=12;shadow=1;" vertex="1" parent="1">
+          <mxGeometry x="871" y="335" width="198" height="45" as="geometry" />
+        </mxCell>
+        <!-- Divider line -->
+        <mxCell id="divider" value="" style="endArrow=none;dashed=1;html=1;strokeColor=#999999;strokeWidth=1;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="700" y="65" as="sourcePoint" />
+            <mxPoint x="700" y="390" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="vsLabel" value="&lt;font style=&quot;font-size:16px;&quot; color=&quot;#666666&quot;&gt;&lt;b&gt;VS&lt;/b&gt;&lt;/font&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="675" y="210" width="50" height="30" as="geometry" />
+        </mxCell>
+        <!-- Bottom conclusion -->
+        <mxCell id="conclusion" value="&lt;font style=&quot;font-size:14px;&quot;&gt;&lt;b&gt;预期：分身推荐转化率 ≈ 传统广告的 2~3 倍&lt;/b&gt;&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;arcSize=12;shadow=1;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="350" y="440" width="700" height="50" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

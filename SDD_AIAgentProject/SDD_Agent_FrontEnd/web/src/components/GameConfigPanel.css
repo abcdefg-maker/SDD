@@ -1,0 +1,68 @@
+.game-config-panel {
+  padding: 16px;
+  background: var(--bg-elevated);
+  height: 100%;
+  overflow-y: auto;
+}
+
+.game-config-loading,
+.game-config-empty {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100%;
+  color: var(--text-tertiary);
+}
+
+.panel-title {
+  margin-bottom: 16px !important;
+  color: var(--text-primary) !important;
+}
+
+.config-card {
+  margin-bottom: 12px;
+  background: var(--bg-card) !important;
+  border-color: var(--border-subtle) !important;
+}
+
+.config-card .ant-card-head {
+  background: transparent;
+  border-color: var(--border-subtle);
+}
+
+.config-card .ant-card-head-title {
+  color: var(--text-primary);
+}
+
+.config-item {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.config-item .ant-typography {
+  color: var(--text-secondary);
+}
+
+.select-option {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.summary-card {
+  background: var(--accent-blue-light) !important;
+  border-color: var(--accent-blue) !important;
+}
+
+.selection-summary {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  margin-top: 8px;
+}
+
+.selection-summary .ant-typography {
+  font-size: 12px;
+  color: var(--text-secondary);
+}

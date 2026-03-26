@@ -1,0 +1,47 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(tree:*)",
+      "Bash(xargs ls:*)",
+      "Bash(cat:*)",
+      "Bash(pip install:*)",
+      "Bash(ssh -i \"/Users/CDP/aws_env/ec2_key/dev_ai_global.pem\" ubuntu@34.220.119.9 \"ps aux | grep python | grep -v grep && curl -s -X POST http://localhost:8444/chat -H ''Content-Type: application/json'' -d ''{\"\"message\"\":\"\"hello\"\"}''\")",
+      "Bash(./deploy.sh:*)",
+      "Bash(timeout 5 python:*)",
+      "Bash(npm run build:*)",
+      "Bash(git add:*)",
+      "Bash(git commit -m \"$\\(cat <<''EOF''\nchore: 更新 Claude 本地权限配置\n\nCo-Authored-By: Claude <noreply@anthropic.com>\nEOF\n\\)\")",
+      "Bash(git push:*)",
+      "Bash(ssh:*)",
+      "Bash(git commit:*)",
+      "Bash(ls:*)",
+      "Bash(grep -n \"user_game\\\\|game_template\\\\|game_categorize\\\\|ad_game\" /Users/CDP/project/LifeX/Airvana/Airvana/app/*.py /Users/CDP/project/LifeX/Airvana/Airvana/layers/*.py)",
+      "Bash(find /Users/CDP/project/LifeX/Airvana/Airvana/web/src/games/survivor -type f -name \"*.js\" -o -name \"*.ts\" -o -name \"*.tsx\" 2>/dev/null | head -20)",
+      "Bash(grep -l \"image\\\\|asset\\\\|sprite\" /Users/CDP/project/LifeX/Airvana/Airvana/web/src/games/survivor/scenes/*.js 2>/dev/null)",
+      "Bash(du -sh /Users/CDP/project/LifeX/Airvana/Airvana/web/src/games/*)",
+      "Bash(cd /Users/CDP/project/LifeX/Airvana/AIADAvatarAgentAIGPrj && chmod +x .claude/skills/drawio-to-img/scripts/export-drawio.sh && bash .claude/skills/drawio-to-img/scripts/export-drawio.sh docs/images/regenesis/)",
+      "Bash(cd /Users/CDP/project/LifeX/Airvana/AIADAvatarAgentAIGPrj && chmod +x .claude/skills/img-compress/scripts/compress.sh && bash .claude/skills/img-compress/scripts/compress.sh docs/images/regenesis/)",
+      "Bash(cd /Users/CDP/project/LifeX/Airvana/AIADAvatarAgentAIGPrj && bash .claude/skills/drawio-to-img/scripts/export-drawio.sh docs/images/regenesis/platform-overview.drawio && bash .claude/skills/img-compress/scripts/compress.sh docs/images/regenesis/platform-overview.png)",
+      "Bash(/Applications/draw.io.app/Contents/MacOS/draw.io --export --format png --scale 2 --output /Users/CDP/project/LifeX/Airvana/AIADAvatarAgentAIGPrj/docs/images/regenesis/guiyuan-pipeline.png /Users/CDP/project/LifeX/Airvana/AIADAvatarAgentAIGPrj/docs/images/regenesis/guiyuan-pipeline.drawio 2>&1)",
+      "Bash(/Applications/draw.io.app/Contents/MacOS/draw.io --export --format png --scale 2 --crop --output /Users/CDP/project/LifeX/Airvana/AIADAvatarAgentAIGPrj/docs/images/regenesis/avatar-dual-role.png /Users/CDP/project/LifeX/Airvana/AIADAvatarAgentAIGPrj/docs/images/regenesis/avatar-dual-role.drawio 2>&1)",
+      "Bash(/Applications/draw.io.app/Contents/MacOS/draw.io --export --format png --scale 2 --crop --output /Users/CDP/project/LifeX/Airvana/AIADAvatarAgentAIGPrj/docs/images/regenesis/three-layer-architecture.png /Users/CDP/project/LifeX/Airvana/AIADAvatarAgentAIGPrj/docs/images/regenesis/three-layer-architecture.drawio 2>&1)",
+      "Bash(/Applications/draw.io.app/Contents/MacOS/draw.io --export --format png --scale 2 --output /Users/CDP/project/LifeX/Airvana/AIADAvatarAgentAIGPrj/docs/images/regenesis/avatar-dual-role.png /Users/CDP/project/LifeX/Airvana/AIADAvatarAgentAIGPrj/docs/images/regenesis/avatar-dual-role.drawio 2>&1)",
+      "Bash(/Applications/draw.io.app/Contents/MacOS/draw.io --export --format png --scale 2 --output /Users/CDP/project/LifeX/Airvana/AIADAvatarAgentAIGPrj/docs/images/regenesis/three-layer-architecture.png /Users/CDP/project/LifeX/Airvana/AIADAvatarAgentAIGPrj/docs/images/regenesis/three-layer-architecture.drawio 2>&1)",
+      "Bash(/Applications/draw.io.app/Contents/MacOS/draw.io --export --format png --scale 2 --output dual-channel-insight.png dual-channel-insight.drawio 2>&1)",
+      "Bash(/Applications/draw.io.app/Contents/MacOS/draw.io --export --format png --scale 2 --output cross-game-memory.png cross-game-memory.drawio 2>&1)",
+      "Bash(/Applications/draw.io.app/Contents/MacOS/draw.io --export --format png --scale 2 --output data-three-channels.png data-three-channels.drawio 2>&1)",
+      "Bash(/Applications/draw.io.app/Contents/MacOS/draw.io --export --format png --scale 2 --output three-layer-architecture.png three-layer-architecture.drawio 2>&1)",
+      "Bash(cp -r /Users/CDP/.claude/skills/markdown-to-pdf /Users/CDP/project/LifeX/Airvana/AIADAvatarAgentAIGPrj/.claude/skills/markdown-to-pdf)",
+      "Bash(python3 /Users/CDP/.claude/skills/markdown-to-pdf/scripts/md_to_html.py \"/Users/CDP/project/LifeX/Airvana/AIADAvatarAgentAIGPrj/docs/归元算法平台-核心技术与能力全景.md\" \"/Users/CDP/project/LifeX/Airvana/AIADAvatarAgentAIGPrj/docs/归元算法平台-核心技术与能力全景.html\" 2>&1)",
+      "mcp__plugin_playwright_playwright__browser_navigate",
+      "Bash(ls /Users/CDP/project/LifeX/Airvana/AIADAvatarAgentAIGPrj/docs/regenesis-platform.html 2>&1 && curl -s -o /dev/null -w \"%{http_code}\" http://localhost:8199/regenesis-platform.html)",
+      "Bash(curl -s -o /dev/null -w \"%{http_code}\" http://localhost:8199/regenesis-platform.html)",
+      "mcp__plugin_playwright_playwright__browser_run_code",
+      "Bash(python3 /Users/CDP/.claude/skills/markdown-to-pdf/scripts/md_to_html.py \"/Users/CDP/project/LifeX/Airvana/AIADAvatarAgentAIGPrj/docs/归元算法平台-核心技术与能力全景.md\" \"/Users/CDP/project/LifeX/Airvana/AIADAvatarAgentAIGPrj/docs/regenesis-platform.html\" 2>&1)"
+    ]
+  },
+  "enableAllProjectMcpServers": true,
+  "enabledMcpjsonServers": [
+    "figma-remote-mcp"
+  ]
+}
